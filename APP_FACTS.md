@@ -28,7 +28,7 @@ build:
 generated:
   date: 2026-12-12
   generator: "appfacts-cli v0.1.0 (scaffold)"
-  inputs_fingerprint: d8cc92dd3d4d8556
+  inputs_fingerprint: 18ec6a1ad0fd7a41
 credits:
   generated_with: https://appfacts.dev
   built_by: "Catalyst Forge — https://www.catalystforge.com/"

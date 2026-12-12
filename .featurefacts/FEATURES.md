@@ -1,6 +1,6 @@
 # Feature register: BugSweeper
 
-Scan `scan-4ffe91a3f783`. Candidates are not confirmed capabilities.
+Scan `scan-a2adf6491d2e`. Candidates are not confirmed capabilities.
 
 | ID | Name | Recognition | Lifecycle | Availability | Docs | Tests | Observation |
 |---|---|---|---|---|---|---|---|

@@ -1,9 +1,9 @@
 {
   "schemaVersion": "0.2.0",
-  "scan_id": "scan-4ffe91a3f783",
+  "scan_id": "scan-a2adf6491d2e",
   "tool": "featurefacts",
   "tool_version": "0.2.7",
-  "generated_at": "2026-12-12T15:23:46.240-05:00",
+  "generated_at": "2026-12-12T15:36:06.369-05:00",
   "root": ".",
   "status": "complete",
   "scope": {
@@ -64,8 +64,8 @@
     "files": [
       {
         "path": "package.json",
-        "sha256": "b6582c217dad76e0d30aadbe898a8b290c61602b0da2d9f52853d4761c197f25",
-        "bytes": 1293,
+        "sha256": "05624b91f3502bae846dade884fba7ed64d928f825695e4a9b7f7f6ed9d11258",
+        "bytes": 1415,
         "eligible_adapter_ids": [
           "typescript-tree",
           "typescript-node-surface"
@@ -77,8 +77,8 @@
       },
       {
         "path": "README.md",
-        "sha256": "202a140b87420f5d56f8e1ee29b151f3d9208b2c73ebf0781d3669e0a856d87f",
-        "bytes": 5353,
+        "sha256": "4dd37b1da8fca2ac43f48f4dfa9f22a591be3c6b8d0af8ced22cd94510c3c3df",
+        "bytes": 5751,
         "eligible_adapter_ids": [
           "typescript-tree",
           "markdown-document"
@@ -608,6 +608,10 @@
         "reason": "exclude-pattern"
       },
       {
+        "path": "site",
+        "reason": "exclude-pattern"
+      },
+      {
         "path": "tests/fixtures",
         "reason": "exclude-pattern"
       },
@@ -823,11 +827,11 @@
   ],
   "rules_version": "featurefacts-core@0.2.0",
   "fingerprints": {
-    "source": "d58839b94fe93528a5b80d8e437a40f8f84bbe6d873ad5972c3d0e86e4cd7833",
+    "source": "318f2ed5078e4b9887988038246fbce6456eba8b4a5cede4065a90718037355c",
     "config": "65b96dd8f611ab5b1e507004df38487402519449fe8cafcbeb51f168eaea2d89",
     "adapters": "bfa59a2c62e4f45e5bade6f848e11727f03db8c185a16f19beaa6f857876c223",
     "rules": "c7f728a22bf07a27d20f2b0ba60c59d2528cf27f6b218a22272fcbbe465f8971",
-    "registry": "4c8f5f8ce8320cd3c8b5d9c11808ee811023076b39eb6b5868646a9a41544869",
+    "registry": "2c6fffd5c081bdacc0f2bf9964011dc725f17b402bc01c5da1e29192ee7887dd",
     "projection": "bcab95299fce51b8bafde9e8c0a6c42fc9d263ec3c4d54f67efd3f231b8f8bff"
   },
   "artifacts": [
@@ -837,31 +841,31 @@
     },
     {
       "path": ".featurefacts/docs-index.json",
-      "sha256": "ccb329d8e31e1769f95979e625dd0e4d477e244bce6e4235409b1bb8da51b077"
+      "sha256": "163875ee1992e9815275e9a4f34978cb276664adf860b43ee3447420f6b198c3"
     },
     {
       "path": ".featurefacts/features.json",
-      "sha256": "8d368334e495511b9575502352c1a4843bdc8f2e8e95271f433f8423a4d7b6ee"
+      "sha256": "00735df979023e5777a090a840b52d2118a3a1e31582b9957dfb15b96f48dbf6"
     },
     {
       "path": ".featurefacts/FEATURES.md",
-      "sha256": "ed4137661e7f1fcd1b8ad38936e8e70946d1c7cde4b1a6c4765e38b232ebd207"
+      "sha256": "e4bcd2a40729aaef43c3e43d418abd373384c0689d39be0b9c6b118cb914aeda"
     },
     {
       "path": ".featurefacts/features.yaml",
-      "sha256": "45380cea6cf68e4ebde41922365a2fc0dff9c171f27419507d4edcc29e6ae6c8"
+      "sha256": "9f45a34aa2ec5daa8423017d16e033670c513f5f0e1fcebd7679e9980ad91f27"
     },
     {
       "path": ".featurefacts/gaps.yaml",
-      "sha256": "519ab96138ad78b2ddb7f72adf1dc9176781b77125cc1200cca9a50d1df411c1"
+      "sha256": "d7d891832de3c0c082dd1421af213df01f002386ffd0e1ef84d751abd9a390c5"
     },
     {
       "path": ".featurefacts/surfaces.json",
-      "sha256": "bd401994b161d9b04863e378a97abc07c1efb04da91c5a584b95c9f536c103ce"
+      "sha256": "f332667f73d82eb38a2bcf5e4119913c89d9c5a09ecf60118814e5f9df582175"
     },
     {
       "path": ".featurefacts/test-index.json",
-      "sha256": "389845ff26c07c23eb6485d75f9e1c1daa2dcdd6c0a3ddc67ee482cae6a4a668"
+      "sha256": "408f2466e52f078ea60a834a5d8e989ed8978ca955b66329d5011e873c4f681a"
     },
     {
       "path": "FEATURE_FACTS.md",

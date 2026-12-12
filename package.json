@@ -17,7 +17,10 @@
     "test": "svelte-kit sync && vitest run",
     "verify": "pnpm check && pnpm test",
     "bugsweep": "node engine/bugsweep.mjs",
-    "sweep-all": "node engine/sweep-all.mjs"
+    "sweep-all": "node engine/sweep-all.mjs",
+    "ship": "pnpm --dir site run ship",
+    "site:dev": "pnpm --dir site dev",
+    "site:build": "pnpm --dir site build"
   },
   "engines": {
     "node": ">=20"

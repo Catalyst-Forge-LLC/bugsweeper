@@ -56,6 +56,17 @@ Transient endpoint failures (429, 5xx, oMLX memory-guard responses, connection r
 
 Source preview uses the same jail as the skeptic: resolved real paths must stay inside `repoRoot`, `..` is rejected, and `.git/` plus secret-like files are not read. If the recorded root is not on this machine, the panel says so instead of guessing.
 
+## Site
+
+The public page is a FilePress site in `site/`. It does not run a sweep.
+
+```bash
+pnpm site:dev
+pnpm site:build
+```
+
+`pnpm site:dev` claims LocalSlip lease `bugsweeper-site` on port **5214**. `pnpm ship` builds that site and uploads it to Cloudflare Pages project `bugsweeper` on branch `main`. The Pages project and the `bugsweeper.dev` domain still have to exist before the first ship.
+
 ## Checks
 
 ```bash

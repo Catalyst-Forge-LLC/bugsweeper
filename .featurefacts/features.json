@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.2.0",
-  "scan_id": "scan-4ffe91a3f783",
+  "scan_id": "scan-a2adf6491d2e",
   "product": {
     "name": "BugSweeper",
     "type": "typescript-node",
@@ -63,7 +63,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "last_seen_scan_id": "scan-a2adf6491d2e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -78,7 +78,7 @@
           },
           "locator": {
             "path": "package.json",
-            "content_sha256": "b6582c217dad76e0d30aadbe898a8b290c61602b0da2d9f52853d4761c197f25",
+            "content_sha256": "05624b91f3502bae846dade884fba7ed64d928f825695e4a9b7f7f6ed9d11258",
             "symbol": "bin.bugsweep"
           },
           "provenance": {
@@ -188,7 +188,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "last_seen_scan_id": "scan-a2adf6491d2e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -203,7 +203,7 @@
           },
           "locator": {
             "path": "package.json",
-            "content_sha256": "b6582c217dad76e0d30aadbe898a8b290c61602b0da2d9f52853d4761c197f25",
+            "content_sha256": "05624b91f3502bae846dade884fba7ed64d928f825695e4a9b7f7f6ed9d11258",
             "symbol": "bin.sweep-all"
           },
           "provenance": {
@@ -308,7 +308,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "last_seen_scan_id": "scan-a2adf6491d2e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -432,7 +432,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "last_seen_scan_id": "scan-a2adf6491d2e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -551,7 +551,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "last_seen_scan_id": "scan-a2adf6491d2e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -670,7 +670,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "last_seen_scan_id": "scan-a2adf6491d2e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -789,7 +789,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "last_seen_scan_id": "scan-a2adf6491d2e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -913,7 +913,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "last_seen_scan_id": "scan-a2adf6491d2e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -1033,7 +1033,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "last_seen_scan_id": "scan-a2adf6491d2e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -1157,7 +1157,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "last_seen_scan_id": "scan-a2adf6491d2e",
         "reason": "Current source evidence is available."
       },
       "evidence": [

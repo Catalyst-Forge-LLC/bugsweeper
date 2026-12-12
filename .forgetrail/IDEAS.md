@@ -2,5 +2,5 @@
 
 Parking lot. Nothing here is scheduled.
 
-- [ ] A public docs site, if the operator wants one later
+- [x] Public page is the FilePress site in `site/`
 - [ ] An MCP server, if a host should call the sweeper as a tool

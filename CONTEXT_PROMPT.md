@@ -12,6 +12,7 @@ An operator points the engine at a checkout and an OpenAI-compatible `/chat/comp
 - **UI:** SvelteKit, Svelte 5, Vite, `adapter-node`. Routes: overview (`/`), findings, sweep, plus read APIs for snapshot, source, log, config, triage, and sweep control.
 - **Package:** `bugsweeper@0.1.0`, `private`, pnpm, Node 20+.
 - **Dev:** LocalSlip lease `bugsweeper`, port 5213, host `127.0.0.1`, `strictPort`.
+- **Site:** FilePress in `site/`. Lease `bugsweeper-site`, port 5214. `pnpm ship` delegates to `site`. Pages project name `bugsweeper`, branch `main`. The project and `bugsweeper.dev` are not created yet.
 - **Checks:** `pnpm check`, `pnpm test`, `pnpm verify` (check then test), `pnpm build`.
 
 ## Constraints that stay

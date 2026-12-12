@@ -1,5 +1,5 @@
 schemaVersion: 0.2.0
-scan_id: scan-4ffe91a3f783
+scan_id: scan-a2adf6491d2e
 product:
   name: BugSweeper
   type: typescript-node
@@ -48,7 +48,7 @@ features:
       reason: No explicit test association. A similar test filename is only a proposal.
     observation:
       state: current
-      last_seen_scan_id: scan-4ffe91a3f783
+      last_seen_scan_id: scan-a2adf6491d2e
       reason: Current source evidence is available.
     evidence:
       - id: cmd-bugsweep-capability
@@ -60,7 +60,7 @@ features:
           claim: Static extraction found implementation surfaces. This is not confirmation.
         locator:
           path: package.json
-          content_sha256: b6582c217dad76e0d30aadbe898a8b290c61602b0da2d9f52853d4761c197f25
+          content_sha256: 05624b91f3502bae846dade884fba7ed64d928f825695e4a9b7f7f6ed9d11258
           symbol: bin.bugsweep
         provenance:
           adapter_id: typescript-node-surface
@@ -142,7 +142,7 @@ features:
       reason: No explicit test association. A similar test filename is only a proposal.
     observation:
       state: current
-      last_seen_scan_id: scan-4ffe91a3f783
+      last_seen_scan_id: scan-a2adf6491d2e
       reason: Current source evidence is available.
     evidence:
       - id: cmd-sweep-all-capability
@@ -154,7 +154,7 @@ features:
           claim: Static extraction found implementation surfaces. This is not confirmation.
         locator:
           path: package.json
-          content_sha256: b6582c217dad76e0d30aadbe898a8b290c61602b0da2d9f52853d4761c197f25
+          content_sha256: 05624b91f3502bae846dade884fba7ed64d928f825695e4a9b7f7f6ed9d11258
           symbol: bin.sweep-all
         provenance:
           adapter_id: typescript-node-surface
@@ -234,7 +234,7 @@ features:
       reason: No explicit test association. A similar test filename is only a proposal.
     observation:
       state: current
-      last_seen_scan_id: scan-4ffe91a3f783
+      last_seen_scan_id: scan-a2adf6491d2e
       reason: Current source evidence is available.
     evidence:
       - id: route-config-capability
@@ -327,7 +327,7 @@ features:
       reason: A test file is named for this capability. Tests were not executed, and a matching filename is not an accepted link.
     observation:
       state: current
-      last_seen_scan_id: scan-4ffe91a3f783
+      last_seen_scan_id: scan-a2adf6491d2e
       reason: Current source evidence is available.
     evidence:
       - id: route-findings-capability
@@ -418,7 +418,7 @@ features:
       reason: No explicit test association. A similar test filename is only a proposal.
     observation:
       state: current
-      last_seen_scan_id: scan-4ffe91a3f783
+      last_seen_scan_id: scan-a2adf6491d2e
       reason: Current source evidence is available.
     evidence:
       - id: route-home-capability
@@ -509,7 +509,7 @@ features:
       reason: No explicit test association. A similar test filename is only a proposal.
     observation:
       state: current
-      last_seen_scan_id: scan-4ffe91a3f783
+      last_seen_scan_id: scan-a2adf6491d2e
       reason: Current source evidence is available.
     evidence:
       - id: route-log-capability
@@ -600,7 +600,7 @@ features:
       reason: No explicit test association. A similar test filename is only a proposal.
     observation:
       state: current
-      last_seen_scan_id: scan-4ffe91a3f783
+      last_seen_scan_id: scan-a2adf6491d2e
       reason: Current source evidence is available.
     evidence:
       - id: route-snapshot-capability
@@ -693,7 +693,7 @@ features:
       reason: A test file is named for this capability. Tests were not executed, and a matching filename is not an accepted link.
     observation:
       state: current
-      last_seen_scan_id: scan-4ffe91a3f783
+      last_seen_scan_id: scan-a2adf6491d2e
       reason: Current source evidence is available.
     evidence:
       - id: route-source-capability
@@ -785,7 +785,7 @@ features:
       reason: No explicit test association. A similar test filename is only a proposal.
     observation:
       state: current
-      last_seen_scan_id: scan-4ffe91a3f783
+      last_seen_scan_id: scan-a2adf6491d2e
       reason: Current source evidence is available.
     evidence:
       - id: route-sweep-capability
@@ -878,7 +878,7 @@ features:
       reason: A test file is named for this capability. Tests were not executed, and a matching filename is not an accepted link.
     observation:
       state: current
-      last_seen_scan_id: scan-4ffe91a3f783
+      last_seen_scan_id: scan-a2adf6491d2e
       reason: Current source evidence is available.
     evidence:
       - id: route-triage-capability
