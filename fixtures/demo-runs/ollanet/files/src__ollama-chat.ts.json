@@ -1,0 +1,76 @@
+{
+  "file": "src/ollama-chat.ts",
+  "sha1": "demo",
+  "bytes": 1200,
+  "lines": 80,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:40:00.000Z",
+  "finish_reason": "stop",
+  "findings": [
+    {
+      "severity": "medium",
+      "category": "logic",
+      "lines": "127-173",
+      "title": "ReadableStream reader not cancelled on error or timeout during streaming",
+      "mechanism": "The reader created at src/ollama-chat.ts:127 is never cancelled or released in the catch block (line 188-193) or the finally block (line 194-196), which only clears the timer; on AbortError or parse errors the underlying HTTP connection may remain open, leaking resources.",
+      "confidence": 0.85,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "The reader created at src/ollama-chat.ts:127 is never cancelled or released in the catch block (line 188-193) or the finally block (line 194-196), which only clears the timer; on AbortError or parse errors the underlying HTTP connection may remain open, leaking resources.",
+        "verified_severity": "medium",
+        "reason": "The reader created at src/ollama-chat.ts:127 is never cancelled or released in the catch block (line 188-193) or the finally block (line 194-196), which only clears the timer; on AbortError or parse errors the underlying HTTP connection may remain open, leaking resources.",
+        "evidence_files": [
+          "src/ollama-chat.ts"
+        ],
+        "rounds": 3,
+        "tool_calls": 4,
+        "files_read": [
+          "src/ollama-chat.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 22000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "The reader created at src/ollama-chat.ts:127 is never cancelled or released in the catch block (line 188-193) or the finally block (line 194-196), which only clears the timer; on AbortError or parse errors the underlying HTTP connection may remain open, leaking resources.",
+          "trigger": "The reader created at src/ollama-chat.ts:127 is never cancelled or released in the catch block (line 188-193) or the finally block (line 194-196), which only clears the timer; on AbortError or parse errors the underlying HTTP connection may remain open, leaking resources.",
+          "tool_calls": 3
+        }
+      }
+    },
+    {
+      "severity": "medium",
+      "category": "logic",
+      "lines": "378-392",
+      "title": "ReadableStream reader not cancelled on error or timeout during pull streaming",
+      "mechanism": "In src/ollama-chat.ts:378, the reader is obtained via res.body.getReader() but the catch block (line 396) and finally block (line 402) never call reader.cancel(), leaving the underlying HTTP connection potentially open after an error.",
+      "confidence": 0.85,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "In src/ollama-chat.ts:378, the reader is obtained via res.body.getReader() but the catch block (line 396) and finally block (line 402) never call reader.cancel(), leaving the underlying HTTP connection potentially open after an error.",
+        "verified_severity": "medium",
+        "reason": "In src/ollama-chat.ts:378, the reader is obtained via res.body.getReader() but the catch block (line 396) and finally block (line 402) never call reader.cancel(), leaving the underlying HTTP connection potentially open after an error.",
+        "evidence_files": [
+          "src/ollama-chat.ts"
+        ],
+        "rounds": 3,
+        "tool_calls": 4,
+        "files_read": [
+          "src/ollama-chat.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 22000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "In src/ollama-chat.ts:378, the reader is obtained via res.body.getReader() but the catch block (line 396) and finally block (line 402) never call reader.cancel(), leaving the underlying HTTP connection potentially open after an error.",
+          "trigger": "In src/ollama-chat.ts:378, the reader is obtained via res.body.getReader() but the catch block (line 396) and finally block (line 402) never call reader.cancel(), leaving the underlying HTTP connection potentially open after an error.",
+          "tool_calls": 3
+        }
+      }
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 18000,
+  "verified_at": "2026-12-12T05:52:16.397Z"
+}

@@ -1,0 +1,45 @@
+{
+  "file": "src/jobs.ts",
+  "sha1": "demo",
+  "bytes": 1200,
+  "lines": 80,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:40:00.000Z",
+  "finish_reason": "stop",
+  "findings": [
+    {
+      "severity": "medium",
+      "category": "error-handling",
+      "lines": "24",
+      "title": "listJobs crashes when updated_at is missing",
+      "mechanism": "readJobs accepts objects that only have id and name. listJobs then calls localeCompare on updated_at, which is optional at runtime, so a corrupt file throws and the whole listing fails.",
+      "confidence": 0.9,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "listJobs('[{\"id\":\"a\",\"name\":\"one\"}]') throws TypeError because updated_at is undefined.",
+        "verified_severity": "medium",
+        "reason": "src/jobs.ts:24 calls a.updated_at.localeCompare without checking the field readJobs left optional.",
+        "evidence_files": [
+          "src/jobs.ts"
+        ],
+        "rounds": 3,
+        "tool_calls": 4,
+        "files_read": [
+          "src/jobs.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 22000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "src/jobs.ts:24 calls a.updated_at.localeCompare without checking the field readJobs left optional.",
+          "trigger": "listJobs('[{\"id\":\"a\",\"name\":\"one\"}]') throws TypeError because updated_at is undefined.",
+          "tool_calls": 3
+        }
+      }
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 18000,
+  "verified_at": "2026-12-12T05:52:16.397Z"
+}

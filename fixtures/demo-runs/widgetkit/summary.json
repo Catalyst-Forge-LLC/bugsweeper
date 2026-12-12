@@ -1,0 +1,39 @@
+{
+  "repo": "widgetkit",
+  "repoRoot": "fixtures/sample-src/widgetkit",
+  "generated_at": "2026-12-12T05:40:11.000Z",
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "eligible": 3,
+  "scanned_ok": 3,
+  "truncated": 0,
+  "errored": 0,
+  "pending": 0,
+  "candidates": 4,
+  "hidden_below_threshold": 0,
+  "confirmed": {
+    "high": 1,
+    "medium": 1,
+    "low": 0
+  },
+  "uncertain": 1,
+  "rejected": 1,
+  "unverified": 0,
+  "top_confirmed": [
+    {
+      "title": "javascript: URLs are written straight into href",
+      "file": "src/render.ts",
+      "lines": "32",
+      "severity": "high",
+      "confidence": 0.93,
+      "reason": "src/render.ts:32 writes href into the attribute. isAllowedHref is unused."
+    },
+    {
+      "title": "listJobs crashes when updated_at is missing",
+      "file": "src/jobs.ts",
+      "lines": "24",
+      "severity": "medium",
+      "confidence": 0.9,
+      "reason": "src/jobs.ts:24 calls localeCompare on an optional updated_at."
+    }
+  ]
+}

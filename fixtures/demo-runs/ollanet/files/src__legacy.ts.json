@@ -1,0 +1,72 @@
+{
+  "file": "src/legacy.ts",
+  "sha1": "demo",
+  "bytes": 1200,
+  "lines": 80,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:40:00.000Z",
+  "finish_reason": "stop",
+  "findings": [
+    {
+      "severity": "medium",
+      "category": "logic",
+      "lines": "88-96",
+      "title": "retry loop spins when choices is an empty array",
+      "mechanism": "The claim says an empty choices array fails the length check and retries forever.",
+      "confidence": 0.71,
+      "verification": {
+        "verdict": "uncertain",
+        "trigger": "none",
+        "verified_severity": "low",
+        "reason": "An empty choices array returns before the retry loop. The first pass treated that return as a spin.",
+        "evidence_files": [
+          "src/legacy.ts"
+        ],
+        "rounds": 3,
+        "tool_calls": 6,
+        "files_read": [
+          "src/legacy.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 31000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "downgraded_from": "confirmed",
+        "downgraded_because": "second skeptic pass rejected: empty choices returns immediately",
+        "second_opinion": {
+          "verdict": "rejected",
+          "reason": "src/legacy.ts returns a parse error when choices.length is 0, so the loop is not entered.",
+          "trigger": "none",
+          "tool_calls": 4
+        }
+      }
+    },
+    {
+      "severity": "medium",
+      "category": "race",
+      "lines": "120-128",
+      "title": "two sweeps can append to the same report",
+      "mechanism": "The claim says BUG_SWEEP.md is appended without a lock.",
+      "confidence": 0.8,
+      "verification": {
+        "verdict": "rejected",
+        "trigger": "none",
+        "verified_severity": "medium",
+        "reason": "The writer uses a temp file plus rename, and a lock file refuses a second sweep-all. Concurrent append does not happen.",
+        "evidence_files": [
+          "src/legacy.ts"
+        ],
+        "rounds": 2,
+        "tool_calls": 3,
+        "files_read": [
+          "src/legacy.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 12000,
+        "verified_at": "2026-12-12T05:52:16.397Z"
+      }
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 18000,
+  "verified_at": "2026-12-12T05:52:16.397Z"
+}

@@ -1,0 +1,87 @@
+{
+  "repo": "ollanet",
+  "repoRoot": "Z:/workspace/ollanet",
+  "generated_at": "2026-12-12T05:52:16.397Z",
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "eligible": 36,
+  "scanned_ok": 36,
+  "truncated": 0,
+  "errored": 0,
+  "pending": 0,
+  "candidates": 13,
+  "hidden_below_threshold": 3,
+  "confirmed": {
+    "high": 0,
+    "medium": 9,
+    "low": 2
+  },
+  "uncertain": 1,
+  "rejected": 1,
+  "unverified": 0,
+  "top_confirmed": [
+    {
+      "title": "suiteRevision hash omits num_predict, repeats, and format fields",
+      "file": "src/bench-suite.ts",
+      "lines": "164-168",
+      "severity": "medium",
+      "confidence": 0.92,
+      "reason": "src/bench-suite.ts:166 builds the canonical string from only `c.id`, `c.role`, and `c.prompt`, omitting `num_predict`, `repeats`, and `format` which are part of the BenchCase interface (lines 13-19) and directly affect benchmark execution parameters."
+    },
+    {
+      "title": "Crash on missing `updated_at` in corrupt JSON file",
+      "file": "src/chat-store.ts",
+      "lines": "144",
+      "severity": "medium",
+      "confidence": 0.92,
+      "reason": "Line 138 only checks `parsed.id` and `Array.isArray(parsed.messages)` but does not check `parsed.updated_at`; line 144 then calls `.localeCompare()` on the potentially undefined `updated_at`, crashing the entire `listChats` call. The `ChatTranscript` interface (line 28) declares `updated_at: string` as required, but the runtime validation does not enforce it, and the `as ChatTranscript` cast on line 137 is a type assertion, not a runtime check."
+    },
+    {
+      "title": "isOurTarget regex fails to match plain `localhost:PORT` targets",
+      "file": "src/funnel.ts",
+      "lines": "203-206",
+      "severity": "medium",
+      "confidence": 0.92,
+      "reason": "The regex at src/funnel.ts:204 has `:?` (zero-or-one colon) between the host group and the digit group, so for input `localhost:11500` the host group matches `localhost`, `:?` matches zero chars, and `\\d+` fails on `:`; backtracking skips the host group entirely and `\\d+` fails on `l`, causing isOurTarget to return false and startFunnel (line 241) to throw a spurious 'already serves' error."
+    },
+    {
+      "title": "XSS via javascript: URI in markdown links",
+      "file": "site/scripts/build-docs.mjs",
+      "lines": "43",
+      "severity": "medium",
+      "confidence": 0.9,
+      "reason": "At site/scripts/build-docs.mjs:43, the regex `\\[([^\\]]+)\\]\\(([^)]+)\\)` captures the URL into `$2` and inserts it directly into `<a href=\"$2\">` with no scheme allowlist or sanitization, allowing `javascript:` URIs to execute arbitrary JS on click."
+    },
+    {
+      "title": "Filtering all `--` arguments corrupts prompts containing `--`",
+      "file": "src/cli.ts",
+      "lines": "101",
+      "severity": "medium",
+      "confidence": 0.85,
+      "reason": "src/cli.ts:101 uses `.filter((arg) => arg !== \"--\")` which removes ALL occurrences of `--` from argv, not just a leading separator; any user prompt containing the literal string `--` as a standalone word will be silently corrupted."
+    },
+    {
+      "title": "JSON-RPC batch responses are sent sequentially, violating atomicity",
+      "file": "src/mcp.ts",
+      "lines": "608-612",
+      "severity": "medium",
+      "confidence": 0.85,
+      "reason": "At src/mcp.ts:608-612, each batch item is processed via `await handleRequest(item)` which calls `ok()`/`fail()` individually (lines 318-326), each invoking `writeMessage()` to emit a separate JSON object; the spec requires a single JSON array response for batch requests."
+    },
+    {
+      "title": "ReadableStream reader not cancelled on error or timeout during streaming",
+      "file": "src/ollama-chat.ts",
+      "lines": "127-173",
+      "severity": "medium",
+      "confidence": 0.85,
+      "reason": "The reader created at src/ollama-chat.ts:127 is never cancelled or released in the catch block (line 188-193) or the finally block (line 194-196), which only clears the timer; on AbortError or parse errors the underlying HTTP connection may remain open, leaking resources."
+    },
+    {
+      "title": "ReadableStream reader not cancelled on error or timeout during pull streaming",
+      "file": "src/ollama-chat.ts",
+      "lines": "378-392",
+      "severity": "medium",
+      "confidence": 0.85,
+      "reason": "In src/ollama-chat.ts:378, the reader is obtained via res.body.getReader() but the catch block (line 396) and finally block (line 402) never call reader.cancel(), leaving the underlying HTTP connection potentially open after an error."
+    }
+  ]
+}
