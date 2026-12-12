@@ -1,0 +1,45 @@
+{
+  "file": "src/cli.ts",
+  "sha1": "demo",
+  "bytes": 1200,
+  "lines": 80,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:40:00.000Z",
+  "finish_reason": "stop",
+  "findings": [
+    {
+      "severity": "medium",
+      "category": "logic",
+      "lines": "101",
+      "title": "Filtering all `--` arguments corrupts prompts containing `--`",
+      "mechanism": "src/cli.ts:101 uses `.filter((arg) => arg !== \"--\")` which removes ALL occurrences of `--` from argv, not just a leading separator; any user prompt containing the literal string `--` as a standalone word will be silently corrupted.",
+      "confidence": 0.85,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "src/cli.ts:101 uses `.filter((arg) => arg !== \"--\")` which removes ALL occurrences of `--` from argv, not just a leading separator; any user prompt containing the literal string `--` as a standalone word will be silently corrupted.",
+        "verified_severity": "medium",
+        "reason": "src/cli.ts:101 uses `.filter((arg) => arg !== \"--\")` which removes ALL occurrences of `--` from argv, not just a leading separator; any user prompt containing the literal string `--` as a standalone word will be silently corrupted.",
+        "evidence_files": [
+          "src/cli.ts"
+        ],
+        "rounds": 3,
+        "tool_calls": 4,
+        "files_read": [
+          "src/cli.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 22000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "src/cli.ts:101 uses `.filter((arg) => arg !== \"--\")` which removes ALL occurrences of `--` from argv, not just a leading separator; any user prompt containing the literal string `--` as a standalone word will be silently corrupted.",
+          "trigger": "src/cli.ts:101 uses `.filter((arg) => arg !== \"--\")` which removes ALL occurrences of `--` from argv, not just a leading separator; any user prompt containing the literal string `--` as a standalone word will be silently corrupted.",
+          "tool_calls": 3
+        }
+      }
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 18000,
+  "verified_at": "2026-12-12T05:52:16.397Z"
+}

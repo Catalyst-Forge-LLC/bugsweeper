@@ -1,0 +1,13 @@
+node_modules/
+.svelte-kit/
+build/
+.bugsweeper/
+**/.bugsweeper-triage.json
+**/.bugsweeper-triage.json.tmp
+runs/
+engine/runs/
+.DS_Store
+.env
+.env.*
+*.log
+!fixtures/demo-runs/overnight.log

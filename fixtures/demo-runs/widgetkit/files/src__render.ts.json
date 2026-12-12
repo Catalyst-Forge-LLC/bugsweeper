@@ -1,0 +1,45 @@
+{
+  "file": "src/render.ts",
+  "sha1": "demo",
+  "bytes": 1200,
+  "lines": 80,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:40:00.000Z",
+  "finish_reason": "stop",
+  "findings": [
+    {
+      "severity": "high",
+      "category": "security",
+      "lines": "32",
+      "title": "javascript: URLs are written straight into href",
+      "mechanism": "renderLink escapes the label but interpolates href into the anchor unchanged. isAllowedHref exists and is never called, so a javascript: URL survives into the document.",
+      "confidence": 0.93,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "renderDocument([{ label: \"docs\", href: \"javascript:alert(1)\" }]) emits a link that runs script on click.",
+        "verified_severity": "high",
+        "reason": "src/render.ts:32 writes href into the attribute. isAllowedHref, which rejects non-http(s)/mailto schemes, is unused.",
+        "evidence_files": [
+          "src/render.ts"
+        ],
+        "rounds": 3,
+        "tool_calls": 5,
+        "files_read": [
+          "src/render.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 22000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "The helper at isAllowedHref is not referenced by renderLink. A javascript: href is copied into the HTML at line 32.",
+          "trigger": "Pass href \"javascript:alert(document.domain)\" through renderDocument.",
+          "tool_calls": 4
+        }
+      }
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 18000,
+  "verified_at": "2026-12-12T05:52:16.397Z"
+}

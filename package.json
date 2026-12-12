@@ -1,0 +1,42 @@
+{
+  "name": "bugsweeper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first two-stage AI bug sweeper. CLI engine plus a read-only SvelteKit UI.",
+  "bin": {
+    "bugsweep": "./engine/bugsweep.mjs",
+    "sweep-all": "./engine/sweep-all.mjs"
+  },
+  "scripts": {
+    "dev": "vite dev --host 127.0.0.1",
+    "build": "vite build",
+    "start": "node build/index.js",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test": "svelte-kit sync && vitest run",
+    "bugsweep": "node engine/bugsweep.mjs",
+    "sweep-all": "node engine/sweep-all.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "^6.0.7",
+    "@sveltejs/kit": "^3.5.2",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@types/node": "^22.20.8",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.8.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

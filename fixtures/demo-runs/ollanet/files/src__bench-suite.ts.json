@@ -1,0 +1,45 @@
+{
+  "file": "src/bench-suite.ts",
+  "sha1": "demo",
+  "bytes": 1200,
+  "lines": 80,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:40:00.000Z",
+  "finish_reason": "stop",
+  "findings": [
+    {
+      "severity": "medium",
+      "category": "logic",
+      "lines": "164-168",
+      "title": "suiteRevision hash omits num_predict, repeats, and format fields",
+      "mechanism": "src/bench-suite.ts:166 builds the canonical string from only `c.id`, `c.role`, and `c.prompt`, omitting `num_predict`, `repeats`, and `format` which are part of the BenchCase interface (lines 13-19) and directly affect benchmark execution parameters.",
+      "confidence": 0.92,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "src/bench-suite.ts:166 builds the canonical string from only `c.id`, `c.role`, and `c.prompt`, omitting `num_predict`, `repeats`, and `format` which are part of the BenchCase interface (lines 13-19) and directly affect benchmark execution parameters.",
+        "verified_severity": "medium",
+        "reason": "src/bench-suite.ts:166 builds the canonical string from only `c.id`, `c.role`, and `c.prompt`, omitting `num_predict`, `repeats`, and `format` which are part of the BenchCase interface (lines 13-19) and directly affect benchmark execution parameters.",
+        "evidence_files": [
+          "src/bench-suite.ts"
+        ],
+        "rounds": 3,
+        "tool_calls": 4,
+        "files_read": [
+          "src/bench-suite.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 22000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "src/bench-suite.ts:166 builds the canonical string from only `c.id`, `c.role`, and `c.prompt`, omitting `num_predict`, `repeats`, and `format` which are part of the BenchCase interface (lines 13-19) and directly affect benchmark execution parameters.",
+          "trigger": "src/bench-suite.ts:166 builds the canonical string from only `c.id`, `c.role`, and `c.prompt`, omitting `num_predict`, `repeats`, and `format` which are part of the BenchCase interface (lines 13-19) and directly affect benchmark execution parameters.",
+          "tool_calls": 3
+        }
+      }
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 18000,
+  "verified_at": "2026-12-12T05:52:16.397Z"
+}

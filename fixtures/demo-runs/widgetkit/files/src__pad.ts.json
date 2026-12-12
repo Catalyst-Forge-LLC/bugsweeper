@@ -1,0 +1,78 @@
+{
+  "file": "src/pad.ts",
+  "sha1": "demo",
+  "bytes": 1200,
+  "lines": 80,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:40:00.000Z",
+  "finish_reason": "stop",
+  "findings": [
+    {
+      "severity": "low",
+      "category": "edge-case",
+      "lines": "24",
+      "title": "clipLabel drops the last kept character",
+      "mechanism": "Values longer than 12 characters are sliced to 11 with no ellipsis, so labels that differ only at the end become identical.",
+      "confidence": 0.66,
+      "verification": {
+        "verdict": "uncertain",
+        "trigger": "none",
+        "verified_severity": "low",
+        "reason": "The slice is deliberate for a fixed column, and no caller treats the result as a unique key.",
+        "evidence_files": [
+          "src/pad.ts"
+        ],
+        "rounds": 2,
+        "tool_calls": 3,
+        "files_read": [
+          "src/pad.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 14000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "downgraded_from": "confirmed",
+        "downgraded_because": "second skeptic pass rejected: truncation is intentional and not load-bearing",
+        "second_opinion": {
+          "verdict": "rejected",
+          "reason": "clipLabel is only used for display. Losing one character does not change stored data.",
+          "trigger": "none",
+          "tool_calls": 2
+        }
+      }
+    },
+    {
+      "severity": "low",
+      "category": "logic",
+      "lines": "29",
+      "title": "indexLabel is off-by-one when the first run is discarded",
+      "mechanism": "When discardFirst is true the function returns the raw index, which the claim says makes counted runs start at 0.",
+      "confidence": 0.7,
+      "verification": {
+        "verdict": "rejected",
+        "trigger": "none",
+        "verified_severity": "low",
+        "reason": "Callers pass the loop index already shifted: the discarded sample is index 0 and is not printed. Counted rows stay 1-based.",
+        "evidence_files": [
+          "src/pad.ts"
+        ],
+        "rounds": 2,
+        "tool_calls": 4,
+        "files_read": [
+          "src/pad.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 16000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "rejected",
+          "reason": "The printer skips index 0 before calling indexLabel, so the returned value is the displayed run number.",
+          "trigger": "none",
+          "tool_calls": 2
+        }
+      }
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 18000,
+  "verified_at": "2026-12-12T05:52:16.397Z"
+}

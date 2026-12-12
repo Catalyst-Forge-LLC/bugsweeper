@@ -1,0 +1,22 @@
+{
+  "repo": "northstar",
+  "repoRoot": "Z:/workspace/northstar",
+  "generated_at": "2026-12-12T04:12:04.000Z",
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "eligible": 18,
+  "scanned_ok": 0,
+  "truncated": 0,
+  "errored": 0,
+  "pending": 18,
+  "candidates": 0,
+  "hidden_below_threshold": 0,
+  "confirmed": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "uncertain": 0,
+  "rejected": 0,
+  "unverified": 0,
+  "top_confirmed": []
+}

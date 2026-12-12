@@ -1,0 +1,45 @@
+{
+  "file": "site/scripts/build-docs.mjs",
+  "sha1": "demo",
+  "bytes": 1200,
+  "lines": 80,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:40:00.000Z",
+  "finish_reason": "stop",
+  "findings": [
+    {
+      "severity": "medium",
+      "category": "security",
+      "lines": "43",
+      "title": "XSS via javascript: URI in markdown links",
+      "mechanism": "At site/scripts/build-docs.mjs:43, the regex `\\[([^\\]]+)\\]\\(([^)]+)\\)` captures the URL into `$2` and inserts it directly into `<a href=\"$2\">` with no scheme allowlist or sanitization, allowing `javascript:` URIs to execute arbitrary JS on click.",
+      "confidence": 0.9,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "At site/scripts/build-docs.mjs:43, the regex `\\[([^\\]]+)\\]\\(([^)]+)\\)` captures the URL into `$2` and inserts it directly into `<a href=\"$2\">` with no scheme allowlist or sanitization, allowing `javascript:` URIs to execute arbitrary JS on click.",
+        "verified_severity": "medium",
+        "reason": "At site/scripts/build-docs.mjs:43, the regex `\\[([^\\]]+)\\]\\(([^)]+)\\)` captures the URL into `$2` and inserts it directly into `<a href=\"$2\">` with no scheme allowlist or sanitization, allowing `javascript:` URIs to execute arbitrary JS on click.",
+        "evidence_files": [
+          "site/scripts/build-docs.mjs"
+        ],
+        "rounds": 3,
+        "tool_calls": 4,
+        "files_read": [
+          "site/scripts/build-docs.mjs"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 22000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "At site/scripts/build-docs.mjs:43, the regex `\\[([^\\]]+)\\]\\(([^)]+)\\)` captures the URL into `$2` and inserts it directly into `<a href=\"$2\">` with no scheme allowlist or sanitization, allowing `javascript:` URIs to execute arbitrary JS on click.",
+          "trigger": "At site/scripts/build-docs.mjs:43, the regex `\\[([^\\]]+)\\]\\(([^)]+)\\)` captures the URL into `$2` and inserts it directly into `<a href=\"$2\">` with no scheme allowlist or sanitization, allowing `javascript:` URIs to execute arbitrary JS on click.",
+          "tool_calls": 3
+        }
+      }
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 18000,
+  "verified_at": "2026-12-12T05:52:16.397Z"
+}

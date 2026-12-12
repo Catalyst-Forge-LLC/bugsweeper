@@ -1,0 +1,89 @@
+{
+  "file": "src/bench.ts",
+  "sha1": "b04f32775c6a51cd484be16cde02e7e7144fa3e0",
+  "bytes": 33624,
+  "lines": 1090,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:47:03.067Z",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 15780,
+    "completion_tokens": 767,
+    "total_tokens": 16547,
+    "input_tokens": 15780,
+    "output_tokens": 767,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 25.87,
+    "total_time": 52.16,
+    "prompt_eval_duration": 25.87,
+    "generation_duration": 26.29,
+    "prompt_tokens_per_second": 609.95,
+    "generation_tokens_per_second": 29.18
+  },
+  "findings": [
+    {
+      "severity": "medium",
+      "category": "logic",
+      "lines": "593-594",
+      "title": "load_ms discarded when cold load succeeds with 0 ms",
+      "mechanism": "When cold load succeeds and load_ms is exactly 0 (e.g., model already loaded, load_duration=0), the condition `cold.error == null && cold.load_ms > 0` is false, and `cold?.error` is undefined (falsy), so the expression falls through to `cold?.load_ms ?? null` which evaluates to `0 ?? null` = 0. However, the redundant reassignment at lines 983-989 then checks `cold.load_ms > 0` (false) and falls to `else if (!parsed.coldLoad)` (false since coldLoad is true) and `else if (cold?.error)` (false), leaving summary.load_ms at 0 from summarizeModel. This is actually consistent. But the summarizeModel expression itself is misleading: when cold is non-null with no error and load_ms=0, it returns 0 (not null), which is then preserved. The real issue is the expression `cold?.error ? null : cold?.load_ms ?? null` — when cold is non-null with no error and load_ms=0, it returns 0, but the intent (per the reassignment logic) is to return null for non-positive load_ms. The summarizeModel and reassignment logic disagree on the 0 case.",
+      "confidence": 0.35
+    },
+    {
+      "severity": "medium",
+      "category": "logic",
+      "lines": "962",
+      "title": "Run numbering off-by-one when hot mode discards first run",
+      "mechanism": "When `discardFirst` is true and `i > 0`, the run number is `i` (not `i + 1`). For reps=4 (runs=3, hot=true), i goes 0,1,2,3. The discarded run (i=0) gets run=0. Then i=1 gets run=1, i=2 gets run=2, i=3 gets run=3. This gives runs 1,2,3 for the counted attempts, which is correct. However, when `discardFirst` is false, the run number is `i + 1`, giving runs 1,2,3 for reps=3. This is consistent. No bug here.",
+      "confidence": 0.15
+    },
+    {
+      "severity": "medium",
+      "category": "logic",
+      "lines": "669",
+      "title": "checkDenom counts all attempts including errors, inflating denominator",
+      "mechanism": "`checkDenom` counts all attempts for check-role cases (including errored ones), but `pass_rate` in `summarizeModel` only counts non-errored attempts with quality. If a check case errors, the denominator in the table display (checkDenom) will be larger than the numerator (passed count from non-errored attempts), making the pass fraction misleading (e.g., '2/3' when only 2 check attempts ran successfully and both passed, but a third errored).",
+      "confidence": 0.75,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "A check-role case has an attempt with an error (e.g., `a.error` is truthy). `checkDenom` (line 717) counts all attempts including errored ones, but `pass_rate` (line 582) is computed only from non-errored attempts with quality (line 580). Display at line 669 computes `Math.round(pass_rate * checkDenom)` / `checkDenom`, yielding a misleading fraction like '2/3' when only 2 valid attempts ran and bo",
+        "verified_severity": "medium",
+        "reason": "At src/bench.ts:717, `checkDenom` counts all check-role attempts (including errored), while at src/bench.ts:580, `pass_rate` filters to `!a.error && a.quality`, causing the display fraction at line 669 to have a denominator larger than the effective cohort.",
+        "evidence_files": [
+          "src/bench.ts"
+        ],
+        "rounds": 4,
+        "tool_calls": 5,
+        "files_read": [
+          "src/bench.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 42826,
+        "verified_at": "2026-12-12T05:17:12.316Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "At src/bench.ts:717, `checkDenom` counts all check-role attempts (including errored), while at src/bench.ts:580, `pass_rate` filters to `!a.error && a.quality`, causing the display fraction at line 669 to have a denominator larger than the effective cohort.",
+          "trigger": "A check-role case has an attempt with `a.error` truthy. `checkDenom` (line 717) counts all attempts including errored ones, while `pass_rate` (line 582) is computed only from non-errored attempts with quality (line 580). Display at line 669 computes `Math.round(pass_rate * checkDenom(m))` / `checkDenom(m)`, yielding a misleading fraction like '2/3' when only 2 valid attempts ran and both passed.",
+          "tool_calls": 7
+        }
+      }
+    },
+    {
+      "severity": "low",
+      "category": "edge-case",
+      "lines": "721",
+      "title": "pad() truncation loses last character without ellipsis",
+      "mechanism": "When a string is exactly MODEL_COL (34) characters long, `s.slice(0, n - 1)` produces a 33-char string plus a space, which is fine. But when a string is longer than n, it's truncated to n-1 chars plus a space, silently dropping characters. This is cosmetic but could truncate model names in the table, making them indistinguishable.",
+      "confidence": 0.4
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 52440,
+  "raw": "{\"findings\":[{\"severity\":\"medium\",\"category\":\"logic\",\"lines\":\"593-594\",\"title\":\"load_ms discarded when cold load succeeds with 0 ms\",\"mechanism\":\"When cold load succeeds and load_ms is exactly 0 (e.g., model already loaded, load_duration=0), the condition `cold.error == null && cold.load_ms > 0` is false, and `cold?.error` is undefined (falsy), so the expression falls through to `cold?.load_ms ?? null` which evaluates to `0 ?? null` = 0. However, the redundant reassignment at lines 983-989 then checks `cold.load_ms > 0` (false) and falls to `else if (!parsed.coldLoad)` (false since coldLoad is true) and `else if (cold?.error)` (false), leaving summary.load_ms at 0 from summarizeModel. This is actually consistent. But the summarizeModel expression itself is misleading: when cold is non-null with no error and load_ms=0, it returns 0 (not null), which is then preserved. The real issue is the expression `cold?.error ? null : cold?.load_ms ?? null` — when cold is non-null with no error and load_ms=0, it returns 0, but the intent (per the reassignment logic) is to return null for non-positive load_ms. The summarizeModel and reassignment logic disagree on the 0 case.\",\"confidence\":0.35},{\"severity\":\"medium\",\"category\":\"logic\",\"lines\":\"962\",\"title\":\"Run numbering off-by-one when hot mode discards first run\",\"mechanism\":\"When `discardFirst` is true and `i > 0`, the run number is `i` (not `i + 1`). For reps=4 (runs=3, hot=true), i goes 0,1,2,3. The discarded run (i=0) gets run=0. Then i=1 gets run=1, i=2 gets run=2, i=3 gets run=3. This gives runs 1,2,3 for the counted attempts, which is correct. However, when `discardFirst` is false, the run number is `i + 1`, giving runs 1,2,3 for reps=3. This is consistent. No bug here.\",\"confidence\":0.15},{\"severity\":\"medium\",\"category\":\"logic\",\"lines\":\"669\",\"title\":\"checkDenom counts all attempts including errors, inflating denominator\",\"mechanism\":\"`checkDenom` counts all attempts for check-role cases (including errored ones), but `pass_rate` in `summarizeModel` only counts non-errored attempts with quality. If a check case errors, the denominator in the table display (checkDenom) will be larger than the numerator (passed count from non-errored attempts), making the pass fraction misleading (e.g., '2/3' when only 2 check attempts ran successfully and both passed, but a third errored).\",\"confidence\":0.75},{\"severity\":\"low\",\"category\":\"edge-case\",\"lines\":\"721\",\"title\":\"pad() truncation loses last character without ellipsis\",\"mechanism\":\"When a string is exactly MODEL_COL (34) characters long, `s.slice(0, n - 1)` produces a 33-char string plus a space, which is fine. But when a string is longer than n, it's truncated to n-1 chars plus a space, silently dropping characters. This is cosmetic but could truncate model names in the table, making them indistinguishable.\",\"confidence\":0.4}]}",
+  "verified_at": "2026-12-12T05:17:34.690Z"
+}

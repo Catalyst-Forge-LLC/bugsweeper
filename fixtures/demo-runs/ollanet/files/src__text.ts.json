@@ -1,0 +1,76 @@
+{
+  "file": "src/text.ts",
+  "sha1": "demo",
+  "bytes": 1200,
+  "lines": 80,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:40:00.000Z",
+  "finish_reason": "stop",
+  "findings": [
+    {
+      "severity": "low",
+      "category": "edge-case",
+      "lines": "18-21",
+      "title": "pad() drops the last character of an exact-width label",
+      "mechanism": "A label whose length equals the column width is sliced to width-1 and a space is appended, so the last glyph never appears.",
+      "confidence": 0.7,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "Pass a 24-character model name into pad(name, 24).",
+        "verified_severity": "low",
+        "reason": "src/text.ts:19 uses slice(0, width - 1) whenever length >= width, including the equal case.",
+        "evidence_files": [
+          "src/text.ts"
+        ],
+        "rounds": 3,
+        "tool_calls": 4,
+        "files_read": [
+          "src/text.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 22000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "src/text.ts:19 uses slice(0, width - 1) whenever length >= width, including the equal case.",
+          "trigger": "Pass a 24-character model name into pad(name, 24).",
+          "tool_calls": 3
+        }
+      }
+    },
+    {
+      "severity": "low",
+      "category": "edge-case",
+      "lines": "44",
+      "title": "empty table row still prints a trailing separator",
+      "mechanism": "row([]) joins an empty list and then the caller always appends a newline plus a rule, leaving a blank band in the report.",
+      "confidence": 0.68,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "Render a summary whose model list is empty.",
+        "verified_severity": "low",
+        "reason": "src/text.ts:44 returns an empty string for no cells, and the report writer does not skip that row.",
+        "evidence_files": [
+          "src/text.ts"
+        ],
+        "rounds": 3,
+        "tool_calls": 4,
+        "files_read": [
+          "src/text.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 22000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "src/text.ts:44 returns an empty string for no cells, and the report writer does not skip that row.",
+          "trigger": "Render a summary whose model list is empty.",
+          "tool_calls": 3
+        }
+      }
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 18000,
+  "verified_at": "2026-12-12T05:52:16.397Z"
+}

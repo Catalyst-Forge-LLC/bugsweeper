@@ -1,0 +1,45 @@
+{
+  "file": "src/funnel.ts",
+  "sha1": "demo",
+  "bytes": 1200,
+  "lines": 80,
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "scanned_at": "2026-12-12T04:40:00.000Z",
+  "finish_reason": "stop",
+  "findings": [
+    {
+      "severity": "medium",
+      "category": "logic",
+      "lines": "203-206",
+      "title": "isOurTarget regex fails to match plain `localhost:PORT` targets",
+      "mechanism": "The regex at src/funnel.ts:204 has `:?` (zero-or-one colon) between the host group and the digit group, so for input `localhost:11500` the host group matches `localhost`, `:?` matches zero chars, and `\\d+` fails on `:`; backtracking skips the host group entirely and `\\d+` fails on `l`, causing isOurTarget to return false and startFunnel (line 241) to throw a spurious 'already serves' error.",
+      "confidence": 0.92,
+      "verification": {
+        "verdict": "confirmed",
+        "trigger": "The regex at src/funnel.ts:204 has `:?` (zero-or-one colon) between the host group and the digit group, so for input `localhost:11500` the host group matches `localhost`, `:?` matches zero chars, and `\\d+` fails on `:`; backtracking skips the host group entirely and `\\d+` fails o",
+        "verified_severity": "medium",
+        "reason": "The regex at src/funnel.ts:204 has `:?` (zero-or-one colon) between the host group and the digit group, so for input `localhost:11500` the host group matches `localhost`, `:?` matches zero chars, and `\\d+` fails on `:`; backtracking skips the host group entirely and `\\d+` fails on `l`, causing isOurTarget to return false and startFunnel (line 241) to throw a spurious 'already serves' error.",
+        "evidence_files": [
+          "src/funnel.ts"
+        ],
+        "rounds": 3,
+        "tool_calls": 4,
+        "files_read": [
+          "src/funnel.ts"
+        ],
+        "model": "Qwen4-35B-A3B-oQ4e-mtp",
+        "elapsed_ms": 22000,
+        "verified_at": "2026-12-12T05:52:16.397Z",
+        "second_opinion": {
+          "verdict": "confirmed",
+          "reason": "The regex at src/funnel.ts:204 has `:?` (zero-or-one colon) between the host group and the digit group, so for input `localhost:11500` the host group matches `localhost`, `:?` matches zero chars, and `\\d+` fails on `:`; backtracking skips the host group entirely and `\\d+` fails on `l`, causing isOurTarget to return false and startFunnel (line 241) to throw a spurious 'already serves' error.",
+          "trigger": "The regex at src/funnel.ts:204 has `:?` (zero-or-one colon) between the host group and the digit group, so for input `localhost:11500` the host group matches `localhost`, `:?` matches zero chars, and `\\d+` fails on `:`; backtracking skips the host group entirely and `\\d+` fails o",
+          "tool_calls": 3
+        }
+      }
+    }
+  ],
+  "status": "ok",
+  "elapsed_ms": 18000,
+  "verified_at": "2026-12-12T05:52:16.397Z"
+}
