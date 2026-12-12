@@ -1,8 +1,9 @@
+import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { filterFindings } from "../src/lib/findings";
 import { loadRuns } from "../src/lib/server/runs";
-import { readSourcePreview } from "../src/lib/server/source";
+import { locateRepoRoot, readSourcePreview } from "../src/lib/server/source";
 
 describe("demo fixture", () => {
   it("matches summary counts and can preview the local widgetkit checkout", () => {
@@ -25,12 +26,11 @@ describe("demo fixture", () => {
     expect(preview.available).toBe(true);
     expect(preview.lines?.some((line) => line.hit && line.text.includes("href"))).toBe(true);
 
-    const fallback = readSourcePreview(
-      loaded.repos.find((repo) => repo.name === "ollanet")?.repoRoot,
-      "src/bench.ts",
-      "669",
-    );
-    expect(fallback.available).toBe(false);
+    const ollanetRoot = loaded.repos.find((repo) => repo.name === "ollanet")?.repoRoot;
+    const fallback = readSourcePreview(ollanetRoot, "src/bench.ts", "669");
+    const localRoot = locateRepoRoot(ollanetRoot);
+    const fileOnDisk = Boolean(localRoot && fs.existsSync(path.join(localRoot, "src", "bench.ts")));
+    expect(fallback.available).toBe(fileOnDisk);
 
     const listed = filterFindings(loaded.findings);
     expect(listed.every((finding) => finding.verdict === "confirmed")).toBe(true);

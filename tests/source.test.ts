@@ -54,7 +54,7 @@ describe("source preview jail", () => {
     expect(readSourcePreview(root, "certs/server.pem", "1").available).toBe(false);
     expect(readSourcePreview(root, "/etc/passwd", "1").reason).toMatch(/absolute/i);
     expect(readSourcePreview("Z:/workspace/missing", "src/app.ts", "1").reason).toMatch(/not available locally/i);
-    expect(locateRepoRoot("Z:/workspace/ollanet")).toBeNull();
+    expect(locateRepoRoot("Z:/workspace/no-such-bugsweeper-repo")).toBeNull();
   });
 
   it("does not follow a repo root symlink out to a secret", () => {

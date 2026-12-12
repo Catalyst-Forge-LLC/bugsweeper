@@ -1,0 +1,39 @@
+profile: forgetrail
+profile_version: 0.1.0
+archetype: internal-tool
+project_status: active
+current_phase_instance: phase-a948a233-3ea3-4003-965a-585d3c06f918
+phase_instances:
+  - id: phase-a948a233-3ea3-4003-965a-585d3c06f918
+    phase: plan
+    status: in_progress
+    started_at: 2026-12-12T20:18:28Z
+    criteria:
+      - id: crit-edbbed2f-71e5-4b0f-94df-1170509304c6
+        text: Record what this application is for
+        status: met
+        evidence_refs:
+          - evidence-readme
+        disposition_reason: Purpose was filled from the README and the engine. The folder name was not used.
+      - id: crit-confirm-classification
+        text: Operator confirms the purpose and the internal-tool classification
+        status: pending
+        evidence_refs: []
+  - id: phase-build
+    phase: build
+    status: not_started
+    criteria:
+      - id: crit-spine-observed
+        text: Record the existing CLI and UI as the build, after the operator leaves plan
+        status: pending
+        evidence_refs: []
+  - id: phase-align
+    phase: align
+    status: not_started
+    criteria:
+      - id: crit-align-brand
+        text: Brand and public launch
+        status: not_applicable
+        evidence_refs: []
+        disposition_reason: Internal tool. No public site or brand pass until the operator reclassifies it.
+transitions: []

@@ -9,12 +9,13 @@
     "sweep-all": "./engine/sweep-all.mjs"
   },
   "scripts": {
-    "dev": "vite dev --host 127.0.0.1",
+    "dev": "localslip claim bugsweeper --port 5213 && vite dev --host 127.0.0.1",
     "build": "vite build",
     "start": "node build/index.js",
-    "preview": "vite preview --host 127.0.0.1",
+    "preview": "localslip claim bugsweeper --port 5213 && vite preview --host 127.0.0.1",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "test": "svelte-kit sync && vitest run",
+    "verify": "pnpm check && pnpm test",
     "bugsweep": "node engine/bugsweep.mjs",
     "sweep-all": "node engine/sweep-all.mjs"
   },

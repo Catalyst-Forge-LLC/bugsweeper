@@ -9,7 +9,7 @@ pnpm install
 pnpm dev
 ```
 
-Open the URL Vite prints (default `http://127.0.0.1:5173`). With no `BUGSWEEPER_RUNS_DIR` and no `./runs` directory, the UI loads `fixtures/demo-runs`, including a tiny `widgetkit` checkout so one finding can show a source preview.
+`pnpm dev` claims the LocalSlip lease `bugsweeper` on port **5213** and Vite binds `127.0.0.1` with `strictPort`. If LocalSlip is not installed, the same port is the fallback. Open `http://127.0.0.1:5213`. With no `BUGSWEEPER_RUNS_DIR` and no `./runs` directory, the UI loads `fixtures/demo-runs`, including a tiny `widgetkit` checkout so one finding can show a source preview.
 
 Point the UI at a real sweep:
 
@@ -61,5 +61,15 @@ Source preview uses the same jail as the skeptic: resolved real paths must stay 
 ```bash
 pnpm check
 pnpm test
+pnpm verify
 pnpm build
 ```
+
+`pnpm verify` runs check, then test.
+
+## xFacts labels
+
+- **AppFacts:** [viewer](https://appfacts.dev/v#af1.eNo9kUFrwzAMhf-K8WGnpGHXnMY6BqUlg3VlhzGGk2iuW8c2lpwQSv_7lKTryebpk_WefJG9LB8z6VQHspTPSe8HgABRZpLGMGnWN8qKAWqhQhDKtWK923AZSVFCBlRDpgdWrGnA4dRzqLbV22e1UM1ZlhdpldNJ6an6wQ_vm2gCMRCTIzMPr3wLqxOy9hvZzuAjN8p9D5ZgayaWvLfGaVaDC528ZrKFwBa-LtKx-IQze8LiPOOBtXdQbe6dHUWE3sAgDhvuW_gFv4GHjWh8F7wDR3hHenMHXqAXCLGHOC8hRN8mTu6dqJOxrbx-Z3K5cdrAqTnsT6ccH_HfMUcApPvonH0KHF0jHh7ENApJ8D4Ym6wYO21lflLgsi5OHCF4NOTjyMUjUcCyKLShY6pX3FWsFSk7IuWvPmrId7t1USeNt1-9_gHM86bo) · [raw](APP_FACTS.md)
+- **FeatureFacts:** [FEATURE_FACTS.md](FEATURE_FACTS.md) — the two commands and the review screens. Internal label.
+
+ToolFacts, AgentFacts, SkillFacts, and ModelFacts do not apply. This is not an MCP server, it does not ship an agent config or a skill, and the model endpoint is one the operator supplies.

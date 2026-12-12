@@ -1,0 +1,331 @@
+{
+  "schemaVersion": "0.2.0",
+  "scan_id": "scan-4ffe91a3f783",
+  "surfaces": [
+    {
+      "id": "cmd-bugsweep",
+      "kind": "command",
+      "ref": "bin bugsweep",
+      "title": "bugsweep",
+      "locator": {
+        "path": "package.json",
+        "content_sha256": "b6582c217dad76e0d30aadbe898a8b290c61602b0da2d9f52853d4761c197f25",
+        "symbol": "bin.bugsweep"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "package-json-bin"
+      },
+      "state": "current"
+    },
+    {
+      "id": "cmd-sweep-all",
+      "kind": "command",
+      "ref": "bin sweep-all",
+      "title": "sweep-all",
+      "locator": {
+        "path": "package.json",
+        "content_sha256": "b6582c217dad76e0d30aadbe898a8b290c61602b0da2d9f52853d4761c197f25",
+        "symbol": "bin.sweep-all"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "package-json-bin"
+      },
+      "state": "current"
+    },
+    {
+      "id": "doc-readme",
+      "kind": "document",
+      "ref": "README.md",
+      "title": "README.md",
+      "locator": {
+        "path": "README.md",
+        "content_sha256": "202a140b87420f5d56f8e1ee29b151f3d9208b2c73ebf0781d3669e0a856d87f"
+      },
+      "provenance": {
+        "adapter_id": "markdown-document",
+        "adapter_version": "0.2.0",
+        "origin": "deterministic",
+        "method": "document-file"
+      },
+      "state": "current"
+    },
+    {
+      "id": "route-api-config",
+      "kind": "route",
+      "ref": "/api/config",
+      "title": "Config",
+      "locator": {
+        "path": "src/routes/api/config/+server.ts",
+        "content_sha256": "43228566bf28891f3fbe2d7c61708651fba23b4516ec10f6843bc210e0fe35c5"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "framework-route-file"
+      },
+      "state": "current"
+    },
+    {
+      "id": "route-api-log",
+      "kind": "route",
+      "ref": "/api/log",
+      "title": "Log",
+      "locator": {
+        "path": "src/routes/api/log/+server.ts",
+        "content_sha256": "57338d72584e57fe42330cdb48f26a124db173fc3ebd1aecb9afa11ef181c934"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "framework-route-file"
+      },
+      "state": "current"
+    },
+    {
+      "id": "route-api-snapshot",
+      "kind": "route",
+      "ref": "/api/snapshot",
+      "title": "Snapshot",
+      "locator": {
+        "path": "src/routes/api/snapshot/+server.ts",
+        "content_sha256": "859f1cbc98d68297f86de480dc1821c59cedbf9b1a4004fd750eacea2bc1c165"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "framework-route-file"
+      },
+      "state": "current"
+    },
+    {
+      "id": "route-api-source",
+      "kind": "route",
+      "ref": "/api/source",
+      "title": "Source",
+      "locator": {
+        "path": "src/routes/api/source/+server.ts",
+        "content_sha256": "c1f62925ea413256aa5962283cf7cf15b53327407dab87d7222409288b7e362b"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "framework-route-file"
+      },
+      "state": "current"
+    },
+    {
+      "id": "route-api-sweep",
+      "kind": "route",
+      "ref": "/api/sweep",
+      "title": "Sweep",
+      "locator": {
+        "path": "src/routes/api/sweep/+server.ts",
+        "content_sha256": "f796658ac954c5f90ac585f4cae188b0df711ea0fb32d5acaaa8c8bd01ea776c"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "framework-route-file"
+      },
+      "state": "current"
+    },
+    {
+      "id": "route-api-triage",
+      "kind": "route",
+      "ref": "/api/triage",
+      "title": "Triage",
+      "locator": {
+        "path": "src/routes/api/triage/+server.ts",
+        "content_sha256": "48584d705c8b4773f4838a8f42ee526f5063f7baaaa500e17fb7f75cd5ad421f"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "framework-route-file"
+      },
+      "state": "current"
+    },
+    {
+      "id": "route-findings",
+      "kind": "route",
+      "ref": "/findings",
+      "title": "Findings",
+      "locator": {
+        "path": "src/routes/findings/+page.svelte",
+        "content_sha256": "eefd29f515ccd07f54de99638d7da505343b91370b482a753ede50b48857ebbd"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "framework-route-file"
+      },
+      "state": "current"
+    },
+    {
+      "id": "route-home",
+      "kind": "route",
+      "ref": "/",
+      "title": "Home",
+      "locator": {
+        "path": "src/routes/+page.svelte",
+        "content_sha256": "0f74973fbad0bff64c2418a1c7fa4054278d5692415bb9246ac70862eb277f65"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "framework-route-file"
+      },
+      "state": "current"
+    },
+    {
+      "id": "route-sweep",
+      "kind": "route",
+      "ref": "/sweep",
+      "title": "Sweep",
+      "locator": {
+        "path": "src/routes/sweep/+page.svelte",
+        "content_sha256": "f5e8a660d1264d03581061fa4e375e6b741ce81360db332a5fff1e0d83fb8957"
+      },
+      "provenance": {
+        "adapter_id": "typescript-node-surface",
+        "adapter_version": "0.2.5",
+        "origin": "deterministic",
+        "method": "framework-route-file"
+      },
+      "state": "current"
+    },
+    {
+      "id": "test-tests-demo-test",
+      "kind": "test",
+      "ref": "tests/demo.test.ts",
+      "title": "tests/demo.test.ts",
+      "locator": {
+        "path": "tests/demo.test.ts",
+        "content_sha256": "9d0ce12751422d2a6b718b60db8e228f988ea9ef5fea0fd61f737b1ec9846b9c"
+      },
+      "provenance": {
+        "adapter_id": "typescript-test",
+        "adapter_version": "0.2.0",
+        "origin": "deterministic",
+        "method": "test-filename"
+      },
+      "state": "current"
+    },
+    {
+      "id": "test-tests-engine-test",
+      "kind": "test",
+      "ref": "tests/engine.test.ts",
+      "title": "tests/engine.test.ts",
+      "locator": {
+        "path": "tests/engine.test.ts",
+        "content_sha256": "aacbbb5e486487a0fa013f83c1703ddc7575821c7ac2d48a4a90541b9da7b7ec"
+      },
+      "provenance": {
+        "adapter_id": "typescript-test",
+        "adapter_version": "0.2.0",
+        "origin": "deterministic",
+        "method": "test-filename"
+      },
+      "state": "current"
+    },
+    {
+      "id": "test-tests-findings-test",
+      "kind": "test",
+      "ref": "tests/findings.test.ts",
+      "title": "tests/findings.test.ts",
+      "locator": {
+        "path": "tests/findings.test.ts",
+        "content_sha256": "8a7d238246a6c43d0cc913836f68c7d595d5a55e99f88056aee697da9840e2bf"
+      },
+      "provenance": {
+        "adapter_id": "typescript-test",
+        "adapter_version": "0.2.0",
+        "origin": "deterministic",
+        "method": "test-filename"
+      },
+      "state": "current"
+    },
+    {
+      "id": "test-tests-runs-test",
+      "kind": "test",
+      "ref": "tests/runs.test.ts",
+      "title": "tests/runs.test.ts",
+      "locator": {
+        "path": "tests/runs.test.ts",
+        "content_sha256": "d7312f680ce08973bf677114bb73a2fbca6125976218ac2e85b94f832ba59d3f"
+      },
+      "provenance": {
+        "adapter_id": "typescript-test",
+        "adapter_version": "0.2.0",
+        "origin": "deterministic",
+        "method": "test-filename"
+      },
+      "state": "current"
+    },
+    {
+      "id": "test-tests-source-test",
+      "kind": "test",
+      "ref": "tests/source.test.ts",
+      "title": "tests/source.test.ts",
+      "locator": {
+        "path": "tests/source.test.ts",
+        "content_sha256": "bebbe1c5ad68845f4b16e04b830fe86b2728f9ce000a27df290f0f6725935667"
+      },
+      "provenance": {
+        "adapter_id": "typescript-test",
+        "adapter_version": "0.2.0",
+        "origin": "deterministic",
+        "method": "test-filename"
+      },
+      "state": "current"
+    },
+    {
+      "id": "test-tests-sweep-args-test",
+      "kind": "test",
+      "ref": "tests/sweep-args.test.ts",
+      "title": "tests/sweep-args.test.ts",
+      "locator": {
+        "path": "tests/sweep-args.test.ts",
+        "content_sha256": "9f0dffb0750eef9e21fd609a9c304828bfb8c71e6716b054635f3e06d2c853d8"
+      },
+      "provenance": {
+        "adapter_id": "typescript-test",
+        "adapter_version": "0.2.0",
+        "origin": "deterministic",
+        "method": "test-filename"
+      },
+      "state": "current"
+    },
+    {
+      "id": "test-tests-triage-test",
+      "kind": "test",
+      "ref": "tests/triage.test.ts",
+      "title": "tests/triage.test.ts",
+      "locator": {
+        "path": "tests/triage.test.ts",
+        "content_sha256": "a3f8e7c20296abe14e7ec9ed54d2794a7b874b36e2096fa99dcdbc4019fa3285"
+      },
+      "provenance": {
+        "adapter_id": "typescript-test",
+        "adapter_version": "0.2.0",
+        "origin": "deterministic",
+        "method": "test-filename"
+      },
+      "state": "current"
+    }
+  ]
+}

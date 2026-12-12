@@ -1,4 +1,5 @@
 node_modules/
+.appledger-cache/
 .svelte-kit/
 build/
 .bugsweeper/

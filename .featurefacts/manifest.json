@@ -1,0 +1,872 @@
+{
+  "schemaVersion": "0.2.0",
+  "scan_id": "scan-4ffe91a3f783",
+  "tool": "featurefacts",
+  "tool_version": "0.2.7",
+  "generated_at": "2026-12-12T15:23:46.240-05:00",
+  "root": ".",
+  "status": "complete",
+  "scope": {
+    "include": [
+      "package.json",
+      "README.md",
+      "CHANGELOG.md",
+      "*.js",
+      "*.mjs",
+      "*.cjs",
+      "*.ts",
+      "src/**",
+      "app/**",
+      "apps/**",
+      "packages/**",
+      "lib/**",
+      "bin/**",
+      "client/**",
+      "server/**",
+      "web/**",
+      "docs/**",
+      "tests/**",
+      "test/**"
+    ],
+    "exclude": [
+      "**/node_modules/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/.git/**",
+      "**/.svelte-kit/**",
+      "**/.turbo/**",
+      "**/.vite/**",
+      "**/.next/**",
+      "**/coverage/**",
+      "**/.env",
+      "**/.env.*",
+      "**/*.pem",
+      "**/*.key",
+      ".featurefacts/**",
+      "FEATURE_FACTS.md",
+      "site/**",
+      "examples/**",
+      "skill/**",
+      "tests/fixtures/**",
+      "*.config.js",
+      "*.config.mjs",
+      "*.config.cjs",
+      "*.config.ts",
+      "*.config.mts",
+      "*.config.cts",
+      ".eslintrc.*",
+      "docs/featurefacts-spec-v0.2.0-with-review/**",
+      "docs/haulout-*.md"
+    ],
+    "supported_ecosystems": [
+      "typescript-node"
+    ],
+    "files": [
+      {
+        "path": "package.json",
+        "sha256": "b6582c217dad76e0d30aadbe898a8b290c61602b0da2d9f52853d4761c197f25",
+        "bytes": 1293,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "README.md",
+        "sha256": "202a140b87420f5d56f8e1ee29b151f3d9208b2c73ebf0781d3669e0a856d87f",
+        "bytes": 5353,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "markdown-document"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "markdown-document"
+        ]
+      },
+      {
+        "path": "src/app.css",
+        "sha256": "2bd02956a1c0321c36b0d52bdc56d6127788e3321ece1d2302a526dc59d03fa0",
+        "bytes": 13393,
+        "eligible_adapter_ids": [
+          "typescript-tree"
+        ],
+        "inspected_by": [
+          "typescript-tree"
+        ]
+      },
+      {
+        "path": "src/app.d.ts",
+        "sha256": "8091ad07c79f7ac9a2edb25acb940528eda91d5799e6fa3bcf81793524ce71a2",
+        "bytes": 194,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/app.html",
+        "sha256": "1f9d02267a9306c99c22a2bed0c702b2eb1f28e89498a582fac8d21e210d0368",
+        "bytes": 655,
+        "eligible_adapter_ids": [
+          "typescript-tree"
+        ],
+        "inspected_by": [
+          "typescript-tree"
+        ]
+      },
+      {
+        "path": "src/lib/components/Inspector.svelte",
+        "sha256": "8a3f495da903f988e6c872e91ddfc951f9ee99fc4613fa006b902b9dc1e86589",
+        "bytes": 8339,
+        "eligible_adapter_ids": [
+          "typescript-tree"
+        ],
+        "inspected_by": [
+          "typescript-tree"
+        ]
+      },
+      {
+        "path": "src/lib/defaults.ts",
+        "sha256": "adb3442332ab124b6e9b3182226c4dee7bb53250127c3233524bbc2ac7825ba6",
+        "bytes": 250,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/findings.ts",
+        "sha256": "df8db542188dea95670f3d3a1858ed45cac566ca4340308a42a1407697d5da4b",
+        "bytes": 2399,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/format.ts",
+        "sha256": "1eaf61c2450e656073ed2170845c2e7b57b32fc5c3d2099b8016e03ff6632b6f",
+        "bytes": 998,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/paths.ts",
+        "sha256": "618df22e71de59c16c8dfb119fb2702c40681a7dcbcaabaad583939fe2aaab5e",
+        "bytes": 303,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/report.ts",
+        "sha256": "be64d0f2ae1d09ec7c7c97073b4df9243e48453d0fab283f4c09d5b248321e45",
+        "bytes": 2117,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/server/config.ts",
+        "sha256": "bd8c8b8a6af81daa1789dd85e1f535f993923273901357d3b261d2cbcbab4078",
+        "bytes": 2701,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/server/http.ts",
+        "sha256": "0f6a3540cd3a12babdcb5523cefce45f1d541053cafb85e0ecbe845427c20c0a",
+        "bytes": 242,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/server/log.ts",
+        "sha256": "ffbf2251592563a0df80107713d602bbee192984f3d1cff32c761b37078a316d",
+        "bytes": 782,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/server/runs.ts",
+        "sha256": "cb4bc3fa8699b53a75ab1d7aa94f743a99804cbec5c111490cae5cd3cf4d8dcd",
+        "bytes": 13182,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/server/snapshot.ts",
+        "sha256": "78d8f10c60d99f48680cb8769e2958d5b72063ac9781e3c04b8065b65f9a8258",
+        "bytes": 1713,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/server/source.ts",
+        "sha256": "07be99ce599179e59c29ccc27509a907ac65c9935dd77ebbab9284177fb6c219",
+        "bytes": 4964,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/server/sweep-args.ts",
+        "sha256": "d6fa7901233cf5c35598f4606f1e3b583a3f2c0079198045695adf2e0f39d00c",
+        "bytes": 3648,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/server/sweep-manager.ts",
+        "sha256": "a21a259b5ea4464a2563630c76c35769e79f32c0f44f80d99f5545eec4fe4ed1",
+        "bytes": 3191,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/server/triage.ts",
+        "sha256": "df1467bdf9769be66c3401098e0505249ddc0f6bf89b93fefab6594723ba4174",
+        "bytes": 2223,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/sweep-store.svelte.ts",
+        "sha256": "a4751287445726e58846b1987622acf8ea448516c511becbc4b89ebeaf9e2662",
+        "bytes": 1233,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/lib/types.ts",
+        "sha256": "21558e0f27b66d985d099101f1e5452179c7fd44880f39ff0e97758ce58cd25a",
+        "bytes": 2934,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/routes/+error.svelte",
+        "sha256": "5013d2aac612ee7af80ed05e2ac1a79c4d1a5280d1d9c81752c909e2ac487c9e",
+        "bytes": 153,
+        "eligible_adapter_ids": [
+          "typescript-tree"
+        ],
+        "inspected_by": [
+          "typescript-tree"
+        ]
+      },
+      {
+        "path": "src/routes/+layout.server.ts",
+        "sha256": "c324cacd786db7710da60fa24ee3ed5056cb72ee8376ed2f15c94cf862d3df2f",
+        "bytes": 194,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/routes/+layout.svelte",
+        "sha256": "5a351e3691c85ae2c948363bdc06fb1dd657a841fc24a3f9304e95ca7a8adc44",
+        "bytes": 4612,
+        "eligible_adapter_ids": [
+          "typescript-tree"
+        ],
+        "inspected_by": [
+          "typescript-tree"
+        ]
+      },
+      {
+        "path": "src/routes/+page.svelte",
+        "sha256": "0f74973fbad0bff64c2418a1c7fa4054278d5692415bb9246ac70862eb277f65",
+        "bytes": 6729,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/routes/api/config/+server.ts",
+        "sha256": "43228566bf28891f3fbe2d7c61708651fba23b4516ec10f6843bc210e0fe35c5",
+        "bytes": 1004,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/routes/api/log/+server.ts",
+        "sha256": "57338d72584e57fe42330cdb48f26a124db173fc3ebd1aecb9afa11ef181c934",
+        "bytes": 283,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/routes/api/snapshot/+server.ts",
+        "sha256": "859f1cbc98d68297f86de480dc1821c59cedbf9b1a4004fd750eacea2bc1c165",
+        "bytes": 154,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/routes/api/source/+server.ts",
+        "sha256": "c1f62925ea413256aa5962283cf7cf15b53327407dab87d7222409288b7e362b",
+        "bytes": 444,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/routes/api/sweep/+server.ts",
+        "sha256": "f796658ac954c5f90ac585f4cae188b0df711ea0fb32d5acaaa8c8bd01ea776c",
+        "bytes": 1361,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/routes/api/triage/+server.ts",
+        "sha256": "48584d705c8b4773f4838a8f42ee526f5063f7baaaa500e17fb7f75cd5ad421f",
+        "bytes": 839,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/routes/findings/+page.svelte",
+        "sha256": "eefd29f515ccd07f54de99638d7da505343b91370b482a753ede50b48857ebbd",
+        "bytes": 6475,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "src/routes/sweep/+page.svelte",
+        "sha256": "f5e8a660d1264d03581061fa4e375e6b741ce81360db332a5fff1e0d83fb8957",
+        "bytes": 5427,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-node-surface"
+        ]
+      },
+      {
+        "path": "tests/demo.test.ts",
+        "sha256": "9d0ce12751422d2a6b718b60db8e228f988ea9ef5fea0fd61f737b1ec9846b9c",
+        "bytes": 2046,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-test"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-test"
+        ]
+      },
+      {
+        "path": "tests/engine.test.ts",
+        "sha256": "aacbbb5e486487a0fa013f83c1703ddc7575821c7ac2d48a4a90541b9da7b7ec",
+        "bytes": 2123,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-test"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-test"
+        ]
+      },
+      {
+        "path": "tests/findings.test.ts",
+        "sha256": "8a7d238246a6c43d0cc913836f68c7d595d5a55e99f88056aee697da9840e2bf",
+        "bytes": 2833,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-test"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-test"
+        ]
+      },
+      {
+        "path": "tests/runs.test.ts",
+        "sha256": "d7312f680ce08973bf677114bb73a2fbca6125976218ac2e85b94f832ba59d3f",
+        "bytes": 2895,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-test"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-test"
+        ]
+      },
+      {
+        "path": "tests/source.test.ts",
+        "sha256": "bebbe1c5ad68845f4b16e04b830fe86b2728f9ce000a27df290f0f6725935667",
+        "bytes": 3876,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-test"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-test"
+        ]
+      },
+      {
+        "path": "tests/sweep-args.test.ts",
+        "sha256": "9f0dffb0750eef9e21fd609a9c304828bfb8c71e6716b054635f3e06d2c853d8",
+        "bytes": 2802,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-test"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-test"
+        ]
+      },
+      {
+        "path": "tests/triage.test.ts",
+        "sha256": "a3f8e7c20296abe14e7ec9ed54d2794a7b874b36e2096fa99dcdbc4019fa3285",
+        "bytes": 2884,
+        "eligible_adapter_ids": [
+          "typescript-tree",
+          "typescript-test"
+        ],
+        "inspected_by": [
+          "typescript-tree",
+          "typescript-test"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "path": ".featurefacts",
+        "reason": "exclude-pattern"
+      },
+      {
+        "path": ".git",
+        "reason": "exclude-pattern"
+      },
+      {
+        "path": ".svelte-kit",
+        "reason": "generated-output"
+      },
+      {
+        "path": "FEATURE_FACTS.md",
+        "reason": "exclude-pattern"
+      },
+      {
+        "path": "node_modules",
+        "reason": "exclude-pattern"
+      },
+      {
+        "path": "tests/fixtures",
+        "reason": "exclude-pattern"
+      },
+      {
+        "path": "vite.config.ts",
+        "reason": "exclude-pattern"
+      },
+      {
+        "path": "vitest.config.ts",
+        "reason": "exclude-pattern"
+      }
+    ]
+  },
+  "adapters": [
+    {
+      "id": "typescript-tree",
+      "version": "0.2.0",
+      "kind": "tree",
+      "state": "completed",
+      "eligible_files": [
+        "package.json",
+        "README.md",
+        "src/app.css",
+        "src/app.d.ts",
+        "src/app.html",
+        "src/lib/components/Inspector.svelte",
+        "src/lib/defaults.ts",
+        "src/lib/findings.ts",
+        "src/lib/format.ts",
+        "src/lib/paths.ts",
+        "src/lib/report.ts",
+        "src/lib/server/config.ts",
+        "src/lib/server/http.ts",
+        "src/lib/server/log.ts",
+        "src/lib/server/runs.ts",
+        "src/lib/server/snapshot.ts",
+        "src/lib/server/source.ts",
+        "src/lib/server/sweep-args.ts",
+        "src/lib/server/sweep-manager.ts",
+        "src/lib/server/triage.ts",
+        "src/lib/sweep-store.svelte.ts",
+        "src/lib/types.ts",
+        "src/routes/+error.svelte",
+        "src/routes/+layout.server.ts",
+        "src/routes/+layout.svelte",
+        "src/routes/+page.svelte",
+        "src/routes/api/config/+server.ts",
+        "src/routes/api/log/+server.ts",
+        "src/routes/api/snapshot/+server.ts",
+        "src/routes/api/source/+server.ts",
+        "src/routes/api/sweep/+server.ts",
+        "src/routes/api/triage/+server.ts",
+        "src/routes/findings/+page.svelte",
+        "src/routes/sweep/+page.svelte",
+        "tests/demo.test.ts",
+        "tests/engine.test.ts",
+        "tests/findings.test.ts",
+        "tests/runs.test.ts",
+        "tests/source.test.ts",
+        "tests/sweep-args.test.ts",
+        "tests/triage.test.ts"
+      ],
+      "inspected_files": [
+        "package.json",
+        "README.md",
+        "src/app.css",
+        "src/app.d.ts",
+        "src/app.html",
+        "src/lib/components/Inspector.svelte",
+        "src/lib/defaults.ts",
+        "src/lib/findings.ts",
+        "src/lib/format.ts",
+        "src/lib/paths.ts",
+        "src/lib/report.ts",
+        "src/lib/server/config.ts",
+        "src/lib/server/http.ts",
+        "src/lib/server/log.ts",
+        "src/lib/server/runs.ts",
+        "src/lib/server/snapshot.ts",
+        "src/lib/server/source.ts",
+        "src/lib/server/sweep-args.ts",
+        "src/lib/server/sweep-manager.ts",
+        "src/lib/server/triage.ts",
+        "src/lib/sweep-store.svelte.ts",
+        "src/lib/types.ts",
+        "src/routes/+error.svelte",
+        "src/routes/+layout.server.ts",
+        "src/routes/+layout.svelte",
+        "src/routes/+page.svelte",
+        "src/routes/api/config/+server.ts",
+        "src/routes/api/log/+server.ts",
+        "src/routes/api/snapshot/+server.ts",
+        "src/routes/api/source/+server.ts",
+        "src/routes/api/sweep/+server.ts",
+        "src/routes/api/triage/+server.ts",
+        "src/routes/findings/+page.svelte",
+        "src/routes/sweep/+page.svelte",
+        "tests/demo.test.ts",
+        "tests/engine.test.ts",
+        "tests/findings.test.ts",
+        "tests/runs.test.ts",
+        "tests/source.test.ts",
+        "tests/sweep-args.test.ts",
+        "tests/triage.test.ts"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "typescript-node-surface",
+      "version": "0.2.5",
+      "kind": "surface",
+      "state": "completed",
+      "eligible_files": [
+        "package.json",
+        "src/app.d.ts",
+        "src/lib/defaults.ts",
+        "src/lib/findings.ts",
+        "src/lib/format.ts",
+        "src/lib/paths.ts",
+        "src/lib/report.ts",
+        "src/lib/server/config.ts",
+        "src/lib/server/http.ts",
+        "src/lib/server/log.ts",
+        "src/lib/server/runs.ts",
+        "src/lib/server/snapshot.ts",
+        "src/lib/server/source.ts",
+        "src/lib/server/sweep-args.ts",
+        "src/lib/server/sweep-manager.ts",
+        "src/lib/server/triage.ts",
+        "src/lib/sweep-store.svelte.ts",
+        "src/lib/types.ts",
+        "src/routes/+layout.server.ts",
+        "src/routes/+page.svelte",
+        "src/routes/api/config/+server.ts",
+        "src/routes/api/log/+server.ts",
+        "src/routes/api/snapshot/+server.ts",
+        "src/routes/api/source/+server.ts",
+        "src/routes/api/sweep/+server.ts",
+        "src/routes/api/triage/+server.ts",
+        "src/routes/findings/+page.svelte",
+        "src/routes/sweep/+page.svelte"
+      ],
+      "inspected_files": [
+        "package.json",
+        "src/app.d.ts",
+        "src/lib/defaults.ts",
+        "src/lib/findings.ts",
+        "src/lib/format.ts",
+        "src/lib/paths.ts",
+        "src/lib/report.ts",
+        "src/lib/server/config.ts",
+        "src/lib/server/http.ts",
+        "src/lib/server/log.ts",
+        "src/lib/server/runs.ts",
+        "src/lib/server/snapshot.ts",
+        "src/lib/server/source.ts",
+        "src/lib/server/sweep-args.ts",
+        "src/lib/server/sweep-manager.ts",
+        "src/lib/server/triage.ts",
+        "src/lib/sweep-store.svelte.ts",
+        "src/lib/types.ts",
+        "src/routes/+layout.server.ts",
+        "src/routes/+page.svelte",
+        "src/routes/api/config/+server.ts",
+        "src/routes/api/log/+server.ts",
+        "src/routes/api/snapshot/+server.ts",
+        "src/routes/api/source/+server.ts",
+        "src/routes/api/sweep/+server.ts",
+        "src/routes/api/triage/+server.ts",
+        "src/routes/findings/+page.svelte",
+        "src/routes/sweep/+page.svelte"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "markdown-document",
+      "version": "0.2.0",
+      "kind": "document",
+      "state": "completed",
+      "eligible_files": [
+        "README.md"
+      ],
+      "inspected_files": [
+        "README.md"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "typescript-test",
+      "version": "0.2.0",
+      "kind": "test",
+      "state": "completed",
+      "eligible_files": [
+        "tests/demo.test.ts",
+        "tests/engine.test.ts",
+        "tests/findings.test.ts",
+        "tests/runs.test.ts",
+        "tests/source.test.ts",
+        "tests/sweep-args.test.ts",
+        "tests/triage.test.ts"
+      ],
+      "inspected_files": [
+        "tests/demo.test.ts",
+        "tests/engine.test.ts",
+        "tests/findings.test.ts",
+        "tests/runs.test.ts",
+        "tests/source.test.ts",
+        "tests/sweep-args.test.ts",
+        "tests/triage.test.ts"
+      ],
+      "diagnostics": []
+    }
+  ],
+  "rules_version": "featurefacts-core@0.2.0",
+  "fingerprints": {
+    "source": "d58839b94fe93528a5b80d8e437a40f8f84bbe6d873ad5972c3d0e86e4cd7833",
+    "config": "65b96dd8f611ab5b1e507004df38487402519449fe8cafcbeb51f168eaea2d89",
+    "adapters": "bfa59a2c62e4f45e5bade6f848e11727f03db8c185a16f19beaa6f857876c223",
+    "rules": "c7f728a22bf07a27d20f2b0ba60c59d2528cf27f6b218a22272fcbbe465f8971",
+    "registry": "4c8f5f8ce8320cd3c8b5d9c11808ee811023076b39eb6b5868646a9a41544869",
+    "projection": "bcab95299fce51b8bafde9e8c0a6c42fc9d263ec3c4d54f67efd3f231b8f8bff"
+  },
+  "artifacts": [
+    {
+      "path": ".featurefacts/config.yaml",
+      "sha256": "53cad09906c30475636e4229e026839861c0988549526d2816070f3ab4d960ed"
+    },
+    {
+      "path": ".featurefacts/docs-index.json",
+      "sha256": "ccb329d8e31e1769f95979e625dd0e4d477e244bce6e4235409b1bb8da51b077"
+    },
+    {
+      "path": ".featurefacts/features.json",
+      "sha256": "8d368334e495511b9575502352c1a4843bdc8f2e8e95271f433f8423a4d7b6ee"
+    },
+    {
+      "path": ".featurefacts/FEATURES.md",
+      "sha256": "ed4137661e7f1fcd1b8ad38936e8e70946d1c7cde4b1a6c4765e38b232ebd207"
+    },
+    {
+      "path": ".featurefacts/features.yaml",
+      "sha256": "45380cea6cf68e4ebde41922365a2fc0dff9c171f27419507d4edcc29e6ae6c8"
+    },
+    {
+      "path": ".featurefacts/gaps.yaml",
+      "sha256": "519ab96138ad78b2ddb7f72adf1dc9176781b77125cc1200cca9a50d1df411c1"
+    },
+    {
+      "path": ".featurefacts/surfaces.json",
+      "sha256": "bd401994b161d9b04863e378a97abc07c1efb04da91c5a584b95c9f536c103ce"
+    },
+    {
+      "path": ".featurefacts/test-index.json",
+      "sha256": "389845ff26c07c23eb6485d75f9e1c1daa2dcdd6c0a3ddc67ee482cae6a4a668"
+    },
+    {
+      "path": "FEATURE_FACTS.md",
+      "sha256": "f5f39967da9eab638a0612aa82b14a45e400982a961fc067e2a20675128d3c0a"
+    }
+  ],
+  "diagnostics": []
+}

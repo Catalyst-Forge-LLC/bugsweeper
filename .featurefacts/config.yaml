@@ -1,0 +1,122 @@
+schemaVersion: 0.2.0
+include:
+  - package.json
+  - README.md
+  - CHANGELOG.md
+  - "*.js"
+  - "*.mjs"
+  - "*.cjs"
+  - "*.ts"
+  - src/**
+  - app/**
+  - apps/**
+  - packages/**
+  - lib/**
+  - bin/**
+  - client/**
+  - server/**
+  - web/**
+  - docs/**
+  - tests/**
+  - test/**
+exclude:
+  - "**/node_modules/**"
+  - "**/dist/**"
+  - "**/build/**"
+  - "**/.git/**"
+  - "**/.svelte-kit/**"
+  - "**/.turbo/**"
+  - "**/.vite/**"
+  - "**/.next/**"
+  - "**/coverage/**"
+  - "**/.env"
+  - "**/.env.*"
+  - "**/*.pem"
+  - "**/*.key"
+  - .featurefacts/**
+  - FEATURE_FACTS.md
+  - site/**
+  - examples/**
+  - skill/**
+  - tests/fixtures/**
+  - "*.config.js"
+  - "*.config.mjs"
+  - "*.config.cjs"
+  - "*.config.ts"
+  - "*.config.mts"
+  - "*.config.cts"
+  - .eslintrc.*
+  - docs/featurefacts-spec-v0.2.0-with-review/**
+  - docs/haulout-*.md
+adapters:
+  - id: typescript-tree
+    kind: tree
+    enabled: true
+  - id: typescript-node-surface
+    kind: surface
+    enabled: true
+  - id: markdown-document
+    kind: document
+    enabled: true
+  - id: typescript-test
+    kind: test
+    enabled: true
+externals: []
+curation:
+  selected_ids:
+    - cmd-bugsweep
+    - cmd-sweep-all
+    - route-home
+    - route-findings
+    - route-source
+    - route-triage
+    - route-sweep
+    - route-log
+    - route-config
+    - route-snapshot
+  overrides:
+    cmd-bugsweep:
+      name: Sweep one repo
+    cmd-sweep-all:
+      name: Sweep a workspace
+    route-home:
+      name: Overview
+    route-findings:
+      name: Findings
+    route-source:
+      name: Source preview
+    route-triage:
+      name: Triage notes
+    route-sweep:
+      name: Sweep control
+    route-log:
+      name: Sweep log
+    route-config:
+      name: Runs directory
+    route-snapshot:
+      name: Run snapshot
+  approval:
+    actor: acmegeek
+    source: featurefacts review
+    recorded_at: 2026-12-12T15:20:58.677-05:00
+publication:
+  target: internal
+  include_counts: true
+  include_assessments: true
+  map_link: .featurefacts/FEATURES.md
+policy:
+  enabled: false
+  rules:
+    - id: released-test-links
+      level: fail
+    - id: locked-locators-resolve
+      level: warn
+    - id: unconfirmed-selection
+      level: fail
+  unassessed: warn
+waivers: []
+safety:
+  max_file_bytes: 1048576
+  follow_symlinks: false
+  network: false
+  execute_target_code: false

@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": "0.2.0",
+  "scan_id": "scan-4ffe91a3f783",
+  "product": {
+    "name": "BugSweeper",
+    "type": "typescript-node",
+    "status": "experimental"
+  },
+  "features": [
+    {
+      "type": "feature",
+      "recognition": "confirmed",
+      "lifecycle": "implemented",
+      "availability": {
+        "state": "unknown",
+        "conditions": [],
+        "reason": "Availability is a declaration. Source presence is not a deployment check."
+      },
+      "maturity": "unknown",
+      "audiences": {
+        "state": "unknown",
+        "values": [],
+        "reason": "Audience was not declared."
+      },
+      "discovery": {
+        "state": "unassessed",
+        "surfaces": [],
+        "adapter_ids": [],
+        "reason": "Discovery surfaces were not assessed beyond extracted entry points."
+      },
+      "intent": "unknown",
+      "publication": {
+        "scope": "internal",
+        "reason": "Internal is the conservative default. Public permission requires an attributed declaration."
+      },
+      "entry_points": [
+        "cmd-bugsweep"
+      ],
+      "implements": [],
+      "dependencies": [],
+      "docs": {
+        "state": "partial",
+        "result": "linked-evidence",
+        "adapter_ids": [
+          "markdown-document"
+        ],
+        "links": [
+          {
+            "surface_id": "doc-readme",
+            "association": "static-reference"
+          }
+        ],
+        "reason": "A document names this capability in a heading or code span. That is a sign. It does not mean the documentation is adequate."
+      },
+      "tests": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "typescript-test"
+        ],
+        "links": [],
+        "reason": "No explicit test association. A similar test filename is only a proposal."
+      },
+      "observation": {
+        "state": "current",
+        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "reason": "Current source evidence is available."
+      },
+      "evidence": [
+        {
+          "id": "cmd-bugsweep-capability",
+          "kind": "observed",
+          "state": "current",
+          "assertion": {
+            "field": "capability",
+            "value": "Observed implementation surfaces: cmd-bugsweep. Candidate only until a maintainer confirms the product meaning.",
+            "claim": "Static extraction found implementation surfaces. This is not confirmation."
+          },
+          "locator": {
+            "path": "package.json",
+            "content_sha256": "b6582c217dad76e0d30aadbe898a8b290c61602b0da2d9f52853d4761c197f25",
+            "symbol": "bin.bugsweep"
+          },
+          "provenance": {
+            "adapter_id": "typescript-node-surface",
+            "adapter_version": "0.2.5",
+            "origin": "deterministic",
+            "method": "surface-cluster"
+          }
+        },
+        {
+          "id": "cmd-bugsweep-recognition",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "recognition",
+            "value": "confirmed",
+            "claim": "Confirmed as confirmed in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        },
+        {
+          "id": "cmd-bugsweep-lifecycle",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "lifecycle",
+            "value": "implemented",
+            "claim": "Confirmed as implemented in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        }
+      ],
+      "editorial": {
+        "locked": [],
+        "aliases": [],
+        "notes": ""
+      },
+      "uncertainty_reasons": {
+        "maturity": "No attributed maturity declaration.",
+        "intent": "Discovery intent was not declared."
+      },
+      "id": "cmd-bugsweep",
+      "name": "Bugsweep",
+      "description": "Observed implementation surfaces: cmd-bugsweep. Candidate only until a maintainer confirms the product meaning."
+    },
+    {
+      "type": "feature",
+      "recognition": "confirmed",
+      "lifecycle": "implemented",
+      "availability": {
+        "state": "unknown",
+        "conditions": [],
+        "reason": "Availability is a declaration. Source presence is not a deployment check."
+      },
+      "maturity": "unknown",
+      "audiences": {
+        "state": "unknown",
+        "values": [],
+        "reason": "Audience was not declared."
+      },
+      "discovery": {
+        "state": "unassessed",
+        "surfaces": [],
+        "adapter_ids": [],
+        "reason": "Discovery surfaces were not assessed beyond extracted entry points."
+      },
+      "intent": "unknown",
+      "publication": {
+        "scope": "internal",
+        "reason": "Internal is the conservative default. Public permission requires an attributed declaration."
+      },
+      "entry_points": [
+        "cmd-sweep-all"
+      ],
+      "implements": [],
+      "dependencies": [],
+      "docs": {
+        "state": "partial",
+        "result": "linked-evidence",
+        "adapter_ids": [
+          "markdown-document"
+        ],
+        "links": [
+          {
+            "surface_id": "doc-readme",
+            "association": "static-reference"
+          }
+        ],
+        "reason": "A document names this capability in a heading or code span. That is a sign. It does not mean the documentation is adequate."
+      },
+      "tests": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "typescript-test"
+        ],
+        "links": [],
+        "reason": "No explicit test association. A similar test filename is only a proposal."
+      },
+      "observation": {
+        "state": "current",
+        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "reason": "Current source evidence is available."
+      },
+      "evidence": [
+        {
+          "id": "cmd-sweep-all-capability",
+          "kind": "observed",
+          "state": "current",
+          "assertion": {
+            "field": "capability",
+            "value": "Observed implementation surfaces: cmd-sweep-all. Candidate only until a maintainer confirms the product meaning.",
+            "claim": "Static extraction found implementation surfaces. This is not confirmation."
+          },
+          "locator": {
+            "path": "package.json",
+            "content_sha256": "b6582c217dad76e0d30aadbe898a8b290c61602b0da2d9f52853d4761c197f25",
+            "symbol": "bin.sweep-all"
+          },
+          "provenance": {
+            "adapter_id": "typescript-node-surface",
+            "adapter_version": "0.2.5",
+            "origin": "deterministic",
+            "method": "surface-cluster"
+          }
+        },
+        {
+          "id": "cmd-sweep-all-recognition",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "recognition",
+            "value": "confirmed",
+            "claim": "Confirmed as confirmed in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        },
+        {
+          "id": "cmd-sweep-all-lifecycle",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "lifecycle",
+            "value": "implemented",
+            "claim": "Confirmed as implemented in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        }
+      ],
+      "editorial": {
+        "locked": [],
+        "aliases": [],
+        "notes": ""
+      },
+      "uncertainty_reasons": {
+        "maturity": "No attributed maturity declaration.",
+        "intent": "Discovery intent was not declared."
+      },
+      "id": "cmd-sweep-all",
+      "name": "Sweep All",
+      "description": "Observed implementation surfaces: cmd-sweep-all. Candidate only until a maintainer confirms the product meaning."
+    },
+    {
+      "type": "feature",
+      "recognition": "confirmed",
+      "lifecycle": "implemented",
+      "availability": {
+        "state": "unknown",
+        "conditions": [],
+        "reason": "Availability is a declaration. Source presence is not a deployment check."
+      },
+      "maturity": "unknown",
+      "audiences": {
+        "state": "unknown",
+        "values": [],
+        "reason": "Audience was not declared."
+      },
+      "discovery": {
+        "state": "unassessed",
+        "surfaces": [],
+        "adapter_ids": [],
+        "reason": "Discovery surfaces were not assessed beyond extracted entry points."
+      },
+      "intent": "unknown",
+      "publication": {
+        "scope": "internal",
+        "reason": "Internal is the conservative default. Public permission requires an attributed declaration."
+      },
+      "entry_points": [
+        "route-api-config"
+      ],
+      "implements": [],
+      "dependencies": [],
+      "docs": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "markdown-document"
+        ],
+        "links": [],
+        "reason": "No explicit documentation association. Filename resemblance is not an accepted link."
+      },
+      "tests": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "typescript-test"
+        ],
+        "links": [],
+        "reason": "No explicit test association. A similar test filename is only a proposal."
+      },
+      "observation": {
+        "state": "current",
+        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "reason": "Current source evidence is available."
+      },
+      "evidence": [
+        {
+          "id": "route-config-capability",
+          "kind": "observed",
+          "state": "current",
+          "assertion": {
+            "field": "capability",
+            "value": "Observed implementation surfaces: route-api-config. Candidate only until a maintainer confirms the product meaning.",
+            "claim": "Static extraction found implementation surfaces. This is not confirmation."
+          },
+          "locator": {
+            "path": "src/routes/api/config/+server.ts",
+            "content_sha256": "43228566bf28891f3fbe2d7c61708651fba23b4516ec10f6843bc210e0fe35c5"
+          },
+          "provenance": {
+            "adapter_id": "typescript-node-surface",
+            "adapter_version": "0.2.5",
+            "origin": "deterministic",
+            "method": "surface-cluster"
+          }
+        },
+        {
+          "id": "route-config-recognition",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "recognition",
+            "value": "confirmed",
+            "claim": "Confirmed as confirmed in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        },
+        {
+          "id": "route-config-lifecycle",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "lifecycle",
+            "value": "implemented",
+            "claim": "Confirmed as implemented in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        }
+      ],
+      "editorial": {
+        "locked": [],
+        "aliases": [],
+        "notes": ""
+      },
+      "uncertainty_reasons": {
+        "maturity": "No attributed maturity declaration.",
+        "intent": "Discovery intent was not declared."
+      },
+      "id": "route-config",
+      "name": "Config",
+      "description": "Observed implementation surfaces: route-api-config. Candidate only until a maintainer confirms the product meaning."
+    },
+    {
+      "type": "feature",
+      "recognition": "confirmed",
+      "lifecycle": "implemented",
+      "availability": {
+        "state": "unknown",
+        "conditions": [],
+        "reason": "Availability is a declaration. Source presence is not a deployment check."
+      },
+      "maturity": "unknown",
+      "audiences": {
+        "state": "unknown",
+        "values": [],
+        "reason": "Audience was not declared."
+      },
+      "discovery": {
+        "state": "unassessed",
+        "surfaces": [],
+        "adapter_ids": [],
+        "reason": "Discovery surfaces were not assessed beyond extracted entry points."
+      },
+      "intent": "unknown",
+      "publication": {
+        "scope": "internal",
+        "reason": "Internal is the conservative default. Public permission requires an attributed declaration."
+      },
+      "entry_points": [
+        "route-findings"
+      ],
+      "implements": [],
+      "dependencies": [],
+      "docs": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "markdown-document"
+        ],
+        "links": [],
+        "reason": "No explicit documentation association. Filename resemblance is not an accepted link."
+      },
+      "tests": {
+        "state": "partial",
+        "result": "linked-evidence",
+        "adapter_ids": [
+          "typescript-test"
+        ],
+        "links": [
+          {
+            "surface_id": "test-tests-findings-test",
+            "association": "static-reference"
+          }
+        ],
+        "reason": "A test file is named for this capability. Tests were not executed, and a matching filename is not an accepted link."
+      },
+      "observation": {
+        "state": "current",
+        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "reason": "Current source evidence is available."
+      },
+      "evidence": [
+        {
+          "id": "route-findings-capability",
+          "kind": "observed",
+          "state": "current",
+          "assertion": {
+            "field": "capability",
+            "value": "Observed implementation surfaces: route-findings. Candidate only until a maintainer confirms the product meaning.",
+            "claim": "Static extraction found implementation surfaces. This is not confirmation."
+          },
+          "locator": {
+            "path": "src/routes/findings/+page.svelte",
+            "content_sha256": "eefd29f515ccd07f54de99638d7da505343b91370b482a753ede50b48857ebbd"
+          },
+          "provenance": {
+            "adapter_id": "typescript-node-surface",
+            "adapter_version": "0.2.5",
+            "origin": "deterministic",
+            "method": "surface-cluster"
+          }
+        },
+        {
+          "id": "route-findings-recognition",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "recognition",
+            "value": "confirmed",
+            "claim": "Confirmed as confirmed in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        },
+        {
+          "id": "route-findings-lifecycle",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "lifecycle",
+            "value": "implemented",
+            "claim": "Confirmed as implemented in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        }
+      ],
+      "editorial": {
+        "locked": [],
+        "aliases": [],
+        "notes": ""
+      },
+      "uncertainty_reasons": {
+        "maturity": "No attributed maturity declaration.",
+        "intent": "Discovery intent was not declared."
+      },
+      "id": "route-findings",
+      "name": "Findings",
+      "description": "Observed implementation surfaces: route-findings. Candidate only until a maintainer confirms the product meaning."
+    },
+    {
+      "type": "feature",
+      "recognition": "confirmed",
+      "lifecycle": "implemented",
+      "availability": {
+        "state": "unknown",
+        "conditions": [],
+        "reason": "Availability is a declaration. Source presence is not a deployment check."
+      },
+      "maturity": "unknown",
+      "audiences": {
+        "state": "unknown",
+        "values": [],
+        "reason": "Audience was not declared."
+      },
+      "discovery": {
+        "state": "unassessed",
+        "surfaces": [],
+        "adapter_ids": [],
+        "reason": "Discovery surfaces were not assessed beyond extracted entry points."
+      },
+      "intent": "unknown",
+      "publication": {
+        "scope": "internal",
+        "reason": "Internal is the conservative default. Public permission requires an attributed declaration."
+      },
+      "entry_points": [
+        "route-home"
+      ],
+      "implements": [],
+      "dependencies": [],
+      "docs": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "markdown-document"
+        ],
+        "links": [],
+        "reason": "No explicit documentation association. Filename resemblance is not an accepted link."
+      },
+      "tests": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "typescript-test"
+        ],
+        "links": [],
+        "reason": "No explicit test association. A similar test filename is only a proposal."
+      },
+      "observation": {
+        "state": "current",
+        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "reason": "Current source evidence is available."
+      },
+      "evidence": [
+        {
+          "id": "route-home-capability",
+          "kind": "observed",
+          "state": "current",
+          "assertion": {
+            "field": "capability",
+            "value": "Observed implementation surfaces: route-home. Candidate only until a maintainer confirms the product meaning.",
+            "claim": "Static extraction found implementation surfaces. This is not confirmation."
+          },
+          "locator": {
+            "path": "src/routes/+page.svelte",
+            "content_sha256": "0f74973fbad0bff64c2418a1c7fa4054278d5692415bb9246ac70862eb277f65"
+          },
+          "provenance": {
+            "adapter_id": "typescript-node-surface",
+            "adapter_version": "0.2.5",
+            "origin": "deterministic",
+            "method": "surface-cluster"
+          }
+        },
+        {
+          "id": "route-home-recognition",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "recognition",
+            "value": "confirmed",
+            "claim": "Confirmed as confirmed in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        },
+        {
+          "id": "route-home-lifecycle",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "lifecycle",
+            "value": "implemented",
+            "claim": "Confirmed as implemented in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        }
+      ],
+      "editorial": {
+        "locked": [],
+        "aliases": [],
+        "notes": ""
+      },
+      "uncertainty_reasons": {
+        "maturity": "No attributed maturity declaration.",
+        "intent": "Discovery intent was not declared."
+      },
+      "id": "route-home",
+      "name": "Home",
+      "description": "Observed implementation surfaces: route-home. Candidate only until a maintainer confirms the product meaning."
+    },
+    {
+      "type": "feature",
+      "recognition": "confirmed",
+      "lifecycle": "implemented",
+      "availability": {
+        "state": "unknown",
+        "conditions": [],
+        "reason": "Availability is a declaration. Source presence is not a deployment check."
+      },
+      "maturity": "unknown",
+      "audiences": {
+        "state": "unknown",
+        "values": [],
+        "reason": "Audience was not declared."
+      },
+      "discovery": {
+        "state": "unassessed",
+        "surfaces": [],
+        "adapter_ids": [],
+        "reason": "Discovery surfaces were not assessed beyond extracted entry points."
+      },
+      "intent": "unknown",
+      "publication": {
+        "scope": "internal",
+        "reason": "Internal is the conservative default. Public permission requires an attributed declaration."
+      },
+      "entry_points": [
+        "route-api-log"
+      ],
+      "implements": [],
+      "dependencies": [],
+      "docs": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "markdown-document"
+        ],
+        "links": [],
+        "reason": "No explicit documentation association. Filename resemblance is not an accepted link."
+      },
+      "tests": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "typescript-test"
+        ],
+        "links": [],
+        "reason": "No explicit test association. A similar test filename is only a proposal."
+      },
+      "observation": {
+        "state": "current",
+        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "reason": "Current source evidence is available."
+      },
+      "evidence": [
+        {
+          "id": "route-log-capability",
+          "kind": "observed",
+          "state": "current",
+          "assertion": {
+            "field": "capability",
+            "value": "Observed implementation surfaces: route-api-log. Candidate only until a maintainer confirms the product meaning.",
+            "claim": "Static extraction found implementation surfaces. This is not confirmation."
+          },
+          "locator": {
+            "path": "src/routes/api/log/+server.ts",
+            "content_sha256": "57338d72584e57fe42330cdb48f26a124db173fc3ebd1aecb9afa11ef181c934"
+          },
+          "provenance": {
+            "adapter_id": "typescript-node-surface",
+            "adapter_version": "0.2.5",
+            "origin": "deterministic",
+            "method": "surface-cluster"
+          }
+        },
+        {
+          "id": "route-log-recognition",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "recognition",
+            "value": "confirmed",
+            "claim": "Confirmed as confirmed in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        },
+        {
+          "id": "route-log-lifecycle",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "lifecycle",
+            "value": "implemented",
+            "claim": "Confirmed as implemented in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        }
+      ],
+      "editorial": {
+        "locked": [],
+        "aliases": [],
+        "notes": ""
+      },
+      "uncertainty_reasons": {
+        "maturity": "No attributed maturity declaration.",
+        "intent": "Discovery intent was not declared."
+      },
+      "id": "route-log",
+      "name": "Log",
+      "description": "Observed implementation surfaces: route-api-log. Candidate only until a maintainer confirms the product meaning."
+    },
+    {
+      "type": "feature",
+      "recognition": "confirmed",
+      "lifecycle": "implemented",
+      "availability": {
+        "state": "unknown",
+        "conditions": [],
+        "reason": "Availability is a declaration. Source presence is not a deployment check."
+      },
+      "maturity": "unknown",
+      "audiences": {
+        "state": "unknown",
+        "values": [],
+        "reason": "Audience was not declared."
+      },
+      "discovery": {
+        "state": "unassessed",
+        "surfaces": [],
+        "adapter_ids": [],
+        "reason": "Discovery surfaces were not assessed beyond extracted entry points."
+      },
+      "intent": "unknown",
+      "publication": {
+        "scope": "internal",
+        "reason": "Internal is the conservative default. Public permission requires an attributed declaration."
+      },
+      "entry_points": [
+        "route-api-snapshot"
+      ],
+      "implements": [],
+      "dependencies": [],
+      "docs": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "markdown-document"
+        ],
+        "links": [],
+        "reason": "No explicit documentation association. Filename resemblance is not an accepted link."
+      },
+      "tests": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "typescript-test"
+        ],
+        "links": [],
+        "reason": "No explicit test association. A similar test filename is only a proposal."
+      },
+      "observation": {
+        "state": "current",
+        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "reason": "Current source evidence is available."
+      },
+      "evidence": [
+        {
+          "id": "route-snapshot-capability",
+          "kind": "observed",
+          "state": "current",
+          "assertion": {
+            "field": "capability",
+            "value": "Observed implementation surfaces: route-api-snapshot. Candidate only until a maintainer confirms the product meaning.",
+            "claim": "Static extraction found implementation surfaces. This is not confirmation."
+          },
+          "locator": {
+            "path": "src/routes/api/snapshot/+server.ts",
+            "content_sha256": "859f1cbc98d68297f86de480dc1821c59cedbf9b1a4004fd750eacea2bc1c165"
+          },
+          "provenance": {
+            "adapter_id": "typescript-node-surface",
+            "adapter_version": "0.2.5",
+            "origin": "deterministic",
+            "method": "surface-cluster"
+          }
+        },
+        {
+          "id": "route-snapshot-recognition",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "recognition",
+            "value": "confirmed",
+            "claim": "Confirmed as confirmed in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        },
+        {
+          "id": "route-snapshot-lifecycle",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "lifecycle",
+            "value": "implemented",
+            "claim": "Confirmed as implemented in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        }
+      ],
+      "editorial": {
+        "locked": [],
+        "aliases": [],
+        "notes": ""
+      },
+      "uncertainty_reasons": {
+        "maturity": "No attributed maturity declaration.",
+        "intent": "Discovery intent was not declared."
+      },
+      "id": "route-snapshot",
+      "name": "Snapshot",
+      "description": "Observed implementation surfaces: route-api-snapshot. Candidate only until a maintainer confirms the product meaning."
+    },
+    {
+      "type": "feature",
+      "recognition": "confirmed",
+      "lifecycle": "implemented",
+      "availability": {
+        "state": "unknown",
+        "conditions": [],
+        "reason": "Availability is a declaration. Source presence is not a deployment check."
+      },
+      "maturity": "unknown",
+      "audiences": {
+        "state": "unknown",
+        "values": [],
+        "reason": "Audience was not declared."
+      },
+      "discovery": {
+        "state": "unassessed",
+        "surfaces": [],
+        "adapter_ids": [],
+        "reason": "Discovery surfaces were not assessed beyond extracted entry points."
+      },
+      "intent": "unknown",
+      "publication": {
+        "scope": "internal",
+        "reason": "Internal is the conservative default. Public permission requires an attributed declaration."
+      },
+      "entry_points": [
+        "route-api-source"
+      ],
+      "implements": [],
+      "dependencies": [],
+      "docs": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "markdown-document"
+        ],
+        "links": [],
+        "reason": "No explicit documentation association. Filename resemblance is not an accepted link."
+      },
+      "tests": {
+        "state": "partial",
+        "result": "linked-evidence",
+        "adapter_ids": [
+          "typescript-test"
+        ],
+        "links": [
+          {
+            "surface_id": "test-tests-source-test",
+            "association": "static-reference"
+          }
+        ],
+        "reason": "A test file is named for this capability. Tests were not executed, and a matching filename is not an accepted link."
+      },
+      "observation": {
+        "state": "current",
+        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "reason": "Current source evidence is available."
+      },
+      "evidence": [
+        {
+          "id": "route-source-capability",
+          "kind": "observed",
+          "state": "current",
+          "assertion": {
+            "field": "capability",
+            "value": "Observed implementation surfaces: route-api-source. Candidate only until a maintainer confirms the product meaning.",
+            "claim": "Static extraction found implementation surfaces. This is not confirmation."
+          },
+          "locator": {
+            "path": "src/routes/api/source/+server.ts",
+            "content_sha256": "c1f62925ea413256aa5962283cf7cf15b53327407dab87d7222409288b7e362b"
+          },
+          "provenance": {
+            "adapter_id": "typescript-node-surface",
+            "adapter_version": "0.2.5",
+            "origin": "deterministic",
+            "method": "surface-cluster"
+          }
+        },
+        {
+          "id": "route-source-recognition",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "recognition",
+            "value": "confirmed",
+            "claim": "Confirmed as confirmed in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        },
+        {
+          "id": "route-source-lifecycle",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "lifecycle",
+            "value": "implemented",
+            "claim": "Confirmed as implemented in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        }
+      ],
+      "editorial": {
+        "locked": [],
+        "aliases": [],
+        "notes": ""
+      },
+      "uncertainty_reasons": {
+        "maturity": "No attributed maturity declaration.",
+        "intent": "Discovery intent was not declared."
+      },
+      "id": "route-source",
+      "name": "Source",
+      "description": "Observed implementation surfaces: route-api-source. Candidate only until a maintainer confirms the product meaning."
+    },
+    {
+      "type": "feature",
+      "recognition": "confirmed",
+      "lifecycle": "implemented",
+      "availability": {
+        "state": "unknown",
+        "conditions": [],
+        "reason": "Availability is a declaration. Source presence is not a deployment check."
+      },
+      "maturity": "unknown",
+      "audiences": {
+        "state": "unknown",
+        "values": [],
+        "reason": "Audience was not declared."
+      },
+      "discovery": {
+        "state": "unassessed",
+        "surfaces": [],
+        "adapter_ids": [],
+        "reason": "Discovery surfaces were not assessed beyond extracted entry points."
+      },
+      "intent": "unknown",
+      "publication": {
+        "scope": "internal",
+        "reason": "Internal is the conservative default. Public permission requires an attributed declaration."
+      },
+      "entry_points": [
+        "route-api-sweep",
+        "route-sweep"
+      ],
+      "implements": [],
+      "dependencies": [],
+      "docs": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "markdown-document"
+        ],
+        "links": [],
+        "reason": "No explicit documentation association. Filename resemblance is not an accepted link."
+      },
+      "tests": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "typescript-test"
+        ],
+        "links": [],
+        "reason": "No explicit test association. A similar test filename is only a proposal."
+      },
+      "observation": {
+        "state": "current",
+        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "reason": "Current source evidence is available."
+      },
+      "evidence": [
+        {
+          "id": "route-sweep-capability",
+          "kind": "observed",
+          "state": "current",
+          "assertion": {
+            "field": "capability",
+            "value": "Observed implementation surfaces: route-api-sweep, route-sweep. Candidate only until a maintainer confirms the product meaning.",
+            "claim": "Static extraction found implementation surfaces. This is not confirmation."
+          },
+          "locator": {
+            "path": "src/routes/api/sweep/+server.ts",
+            "content_sha256": "f796658ac954c5f90ac585f4cae188b0df711ea0fb32d5acaaa8c8bd01ea776c"
+          },
+          "provenance": {
+            "adapter_id": "typescript-node-surface",
+            "adapter_version": "0.2.5",
+            "origin": "deterministic",
+            "method": "surface-cluster"
+          }
+        },
+        {
+          "id": "route-sweep-recognition",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "recognition",
+            "value": "confirmed",
+            "claim": "Confirmed as confirmed in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        },
+        {
+          "id": "route-sweep-lifecycle",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "lifecycle",
+            "value": "implemented",
+            "claim": "Confirmed as implemented in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        }
+      ],
+      "editorial": {
+        "locked": [],
+        "aliases": [],
+        "notes": ""
+      },
+      "uncertainty_reasons": {
+        "maturity": "No attributed maturity declaration.",
+        "intent": "Discovery intent was not declared."
+      },
+      "id": "route-sweep",
+      "name": "Sweep",
+      "description": "Observed implementation surfaces: route-api-sweep, route-sweep. Candidate only until a maintainer confirms the product meaning."
+    },
+    {
+      "type": "feature",
+      "recognition": "confirmed",
+      "lifecycle": "implemented",
+      "availability": {
+        "state": "unknown",
+        "conditions": [],
+        "reason": "Availability is a declaration. Source presence is not a deployment check."
+      },
+      "maturity": "unknown",
+      "audiences": {
+        "state": "unknown",
+        "values": [],
+        "reason": "Audience was not declared."
+      },
+      "discovery": {
+        "state": "unassessed",
+        "surfaces": [],
+        "adapter_ids": [],
+        "reason": "Discovery surfaces were not assessed beyond extracted entry points."
+      },
+      "intent": "unknown",
+      "publication": {
+        "scope": "internal",
+        "reason": "Internal is the conservative default. Public permission requires an attributed declaration."
+      },
+      "entry_points": [
+        "route-api-triage"
+      ],
+      "implements": [],
+      "dependencies": [],
+      "docs": {
+        "state": "unassessed",
+        "result": "unknown",
+        "adapter_ids": [
+          "markdown-document"
+        ],
+        "links": [],
+        "reason": "No explicit documentation association. Filename resemblance is not an accepted link."
+      },
+      "tests": {
+        "state": "partial",
+        "result": "linked-evidence",
+        "adapter_ids": [
+          "typescript-test"
+        ],
+        "links": [
+          {
+            "surface_id": "test-tests-triage-test",
+            "association": "static-reference"
+          }
+        ],
+        "reason": "A test file is named for this capability. Tests were not executed, and a matching filename is not an accepted link."
+      },
+      "observation": {
+        "state": "current",
+        "last_seen_scan_id": "scan-4ffe91a3f783",
+        "reason": "Current source evidence is available."
+      },
+      "evidence": [
+        {
+          "id": "route-triage-capability",
+          "kind": "observed",
+          "state": "current",
+          "assertion": {
+            "field": "capability",
+            "value": "Observed implementation surfaces: route-api-triage. Candidate only until a maintainer confirms the product meaning.",
+            "claim": "Static extraction found implementation surfaces. This is not confirmation."
+          },
+          "locator": {
+            "path": "src/routes/api/triage/+server.ts",
+            "content_sha256": "48584d705c8b4773f4838a8f42ee526f5063f7baaaa500e17fb7f75cd5ad421f"
+          },
+          "provenance": {
+            "adapter_id": "typescript-node-surface",
+            "adapter_version": "0.2.5",
+            "origin": "deterministic",
+            "method": "surface-cluster"
+          }
+        },
+        {
+          "id": "route-triage-recognition",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "recognition",
+            "value": "confirmed",
+            "claim": "Confirmed as confirmed in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        },
+        {
+          "id": "route-triage-lifecycle",
+          "kind": "declared",
+          "state": "current",
+          "assertion": {
+            "field": "lifecycle",
+            "value": "implemented",
+            "claim": "Confirmed as implemented in featurefacts review."
+          },
+          "declaration": {
+            "actor": "acmegeek",
+            "source": "featurefacts review",
+            "recorded_at": "2026-12-12T15:20:58.677-05:00"
+          }
+        }
+      ],
+      "editorial": {
+        "locked": [],
+        "aliases": [],
+        "notes": ""
+      },
+      "uncertainty_reasons": {
+        "maturity": "No attributed maturity declaration.",
+        "intent": "Discovery intent was not declared."
+      },
+      "id": "route-triage",
+      "name": "Triage",
+      "description": "Observed implementation surfaces: route-api-triage. Candidate only until a maintainer confirms the product meaning."
+    }
+  ],
+  "redirects": []
+}
