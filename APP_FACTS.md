@@ -3,7 +3,7 @@ app_facts_version: 0.1.0
 name: BugSweeper
 type: local web app and CLI
 status: active
-license: UNKNOWN
+license: MIT
 version: 0.1.0
 repository: https://github.com/Catalyst-Forge-LLC/bugsweeper
 stack:
@@ -28,7 +28,7 @@ build:
 generated:
   date: 2026-12-12
   generator: "appfacts-cli v0.1.0 (scaffold)"
-  inputs_fingerprint: dc0d108d13758767
+  inputs_fingerprint: 4867e341df5c3d96
 credits:
   generated_with: https://appfacts.dev
   built_by: "Catalyst Forge — https://www.catalystforge.com/"
@@ -36,7 +36,7 @@ credits:
 
 # BugSweeper
 
-`local web app and CLI` · **active** · UNKNOWN
+`local web app and CLI` · **active** · MIT
 
 Local-first two-stage AI bug sweeper. CLI engine plus a read-only SvelteKit UI. The engine has no npm dependencies.
 
@@ -68,4 +68,4 @@ Local-first two-stage AI bug sweeper. CLI engine plus a read-only SvelteKit UI. 
 ---
 *Generated with [AppFacts](https://appfacts.dev) · Built by [Catalyst Forge](https://www.catalystforge.com/) · [Visual label][appfacts-label]*
 
-[appfacts-label]: https://appfacts.dev/v#af1.eNo9kUFrwzAMhf-K8WGnpGHXnMY6BqUlg3VlhzGGk2iuW8c2lpwQSv_7lKTryebpk_WefJG9LB8z6VQHspTPSe8HgABRZpLGMGnWN8qKAWqhQhDKtWK923AZSVFCBlRDpgdWrGnA4dRzqLbV22e1UM1ZlhdpldNJ6an6wQ_vm2gCMRCTIzMPr3wLqxOy9hvZzuAjN8p9D5ZgayaWvLfGaVaDC528ZrKFwBa-LtKx-IQze8LiPOOBtXdQbe6dHUWE3sAgDhvuW_gFv4GHjWh8F7wDR3hHenMHXqAXCLGHOC8hRN8mTu6dqJOxrbx-Z3K5cdrAqTnsT6ccH_HfMUcApPvonH0KHF0jHh7ENApJ8D4Ym6wYO21lflLgsi5OHCF4NOTjyMUjUcCyKLShY6pX3FWsFSk7IuWvPmrId7t1USeNt1-9_gHM86bo
+[appfacts-label]: https://appfacts.dev/v#af1.eNo9kUFPwzAMhf9K5AOndhXXnhBDSBODA9tOCKG0NV22NIlip1U17b_jtmOnRM-f8_ycC_RQPmbgdIdQwnNqdwNiwAgZ8BgmzfpaWzVgpXQISrtGrbcbKRNrTiSArtn0KIo1NTqaet43-4Woz1BewGrXJt1Olb08uqujCSxATI7NbPzhG1ydSLTfKKMMPkoj7Hq0jG9mYtl7a1wranChg2sGDQax_7qAE_GJZvZExXnGg2ifqJvcOzuqiL3BQR020rfwC34DDxtV-y54h47pjvTmDrxgrwhjj3FeQIi-SZLaO1UlYxu4fmew3CRtkNQS9qfTTo74P7FEQOK7dS5zKhpdrR4e1GRFrGQfgk2jGDttZX5S0bIuSRwxeDLs4yjFI3Ogsihaw8dUraSrWGvWdiTOX31sMd9u10WVWrr96PUPVgWlog

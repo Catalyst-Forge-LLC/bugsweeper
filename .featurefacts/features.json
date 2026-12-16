@@ -1,10 +1,10 @@
 {
   "schemaVersion": "0.2.0",
-  "scan_id": "scan-a2adf6491d2e",
+  "scan_id": "scan-4a9d7b02dd5e",
   "product": {
     "name": "BugSweeper",
     "type": "typescript-node",
-    "status": "experimental"
+    "status": "active"
   },
   "features": [
     {
@@ -63,7 +63,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-a2adf6491d2e",
+        "last_seen_scan_id": "scan-4a9d7b02dd5e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -78,7 +78,7 @@
           },
           "locator": {
             "path": "package.json",
-            "content_sha256": "05624b91f3502bae846dade884fba7ed64d928f825695e4a9b7f7f6ed9d11258",
+            "content_sha256": "0aea203027ea4f64ac05d2f02e0692c570e1685b526868562d89318b66f2402c",
             "symbol": "bin.bugsweep"
           },
           "provenance": {
@@ -188,7 +188,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-a2adf6491d2e",
+        "last_seen_scan_id": "scan-4a9d7b02dd5e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -203,7 +203,7 @@
           },
           "locator": {
             "path": "package.json",
-            "content_sha256": "05624b91f3502bae846dade884fba7ed64d928f825695e4a9b7f7f6ed9d11258",
+            "content_sha256": "0aea203027ea4f64ac05d2f02e0692c570e1685b526868562d89318b66f2402c",
             "symbol": "bin.sweep-all"
           },
           "provenance": {
@@ -308,7 +308,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-a2adf6491d2e",
+        "last_seen_scan_id": "scan-4a9d7b02dd5e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -432,7 +432,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-a2adf6491d2e",
+        "last_seen_scan_id": "scan-4a9d7b02dd5e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -551,7 +551,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-a2adf6491d2e",
+        "last_seen_scan_id": "scan-4a9d7b02dd5e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -670,7 +670,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-a2adf6491d2e",
+        "last_seen_scan_id": "scan-4a9d7b02dd5e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -789,7 +789,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-a2adf6491d2e",
+        "last_seen_scan_id": "scan-4a9d7b02dd5e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -913,7 +913,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-a2adf6491d2e",
+        "last_seen_scan_id": "scan-4a9d7b02dd5e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -1033,7 +1033,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-a2adf6491d2e",
+        "last_seen_scan_id": "scan-4a9d7b02dd5e",
         "reason": "Current source evidence is available."
       },
       "evidence": [
@@ -1157,7 +1157,7 @@
       },
       "observation": {
         "state": "current",
-        "last_seen_scan_id": "scan-a2adf6491d2e",
+        "last_seen_scan_id": "scan-4a9d7b02dd5e",
         "reason": "Current source evidence is available."
       },
       "evidence": [

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.2.0",
-  "scan_id": "scan-a2adf6491d2e",
+  "scan_id": "scan-4a9d7b02dd5e",
   "surfaces": [
     {
       "id": "cmd-bugsweep",
@@ -9,7 +9,7 @@
       "title": "bugsweep",
       "locator": {
         "path": "package.json",
-        "content_sha256": "05624b91f3502bae846dade884fba7ed64d928f825695e4a9b7f7f6ed9d11258",
+        "content_sha256": "0aea203027ea4f64ac05d2f02e0692c570e1685b526868562d89318b66f2402c",
         "symbol": "bin.bugsweep"
       },
       "provenance": {
@@ -27,7 +27,7 @@
       "title": "sweep-all",
       "locator": {
         "path": "package.json",
-        "content_sha256": "05624b91f3502bae846dade884fba7ed64d928f825695e4a9b7f7f6ed9d11258",
+        "content_sha256": "0aea203027ea4f64ac05d2f02e0692c570e1685b526868562d89318b66f2402c",
         "symbol": "bin.sweep-all"
       },
       "provenance": {
@@ -45,7 +45,7 @@
       "title": "README.md",
       "locator": {
         "path": "README.md",
-        "content_sha256": "4dd37b1da8fca2ac43f48f4dfa9f22a591be3c6b8d0af8ced22cd94510c3c3df"
+        "content_sha256": "d1c39b56d429cab54bb22aeea97c97ba30578b161027f6704b62fa6c22e17a1a"
       },
       "provenance": {
         "adapter_id": "markdown-document",

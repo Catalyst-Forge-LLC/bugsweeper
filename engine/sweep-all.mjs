@@ -2,7 +2,7 @@
 // sweep-all.mjs — overnight, resumable, READ-ONLY multi-repo bug sweep driver.
 // Runs bugsweep.mjs (--max-bytes 48000 --resume --verify) over every eligible git repo in the workspace and
 // refreshes runs/SUMMARY.md after every repo. All output goes under ./runs/. Scanned repos are never written.
-// Usage: node sweep-all.mjs [--workspace Z:/workspace] [--endpoint URL] [--model NAME] [--pass1-limit 10] [--only a,b] [--plan]
+// Usage: node sweep-all.mjs --model NAME [--workspace <dir>] [--endpoint URL] [--pass1-limit 10] [--only a,b] [--plan]
 //        [--runs <dir>] [--max-bytes 48000] [--skip-dir name] [--no-verify] [--no-double-check]
 import { execFileSync, spawn } from "node:child_process";
 import fs from "node:fs";
@@ -12,15 +12,14 @@ import { fileURLToPath } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url));
 let RUNS = path.join(here, "runs");
 const BUGSWEEP = path.join(here, "bugsweep.mjs");
-const SKIP_EXACT = new Set(["mindcorp", "s3os", "savon", "s3os-next", "consilibots-room", "bugsweep", "suparagent"]);
 const isSkipped = (name) => {
   const n = name.toLowerCase();
-  return SKIP_EXACT.has(n) || n.startsWith("chilon") || n.startsWith(".") || n.startsWith("__");
+  return n.startsWith(".") || n.startsWith("__");
 };
-const PRIORITY = ["ollanet", "consilibots"];
+const PRIORITY = ["ollanet"];
 
 const args = process.argv.slice(2);
-const opt = { workspace: "Z:/workspace", endpoint: "http://sams-macbook-pro:8000/v1", model: "Qwen4-35B-A3B-oQ4e-mtp", pass1Limit: 10, only: null, plan: false, maxBytes: 48000, skipDirs: [], verify: true, doubleCheck: true };
+const opt = { workspace: process.cwd(), endpoint: "http://127.0.0.1:8000/v1", model: "", pass1Limit: 10, only: null, plan: false, maxBytes: 48000, skipDirs: [], verify: true, doubleCheck: true };
 for (let i = 0; i < args.length; i++) {
   const a = args[i];
   if (a === "--workspace") opt.workspace = args[++i];
@@ -149,6 +148,10 @@ function runBugsweep(repo, limit) {
 function releaseLock() { try { fs.unlinkSync(path.join(RUNS, "sweep-all.lock")); } catch { /* ignore */ } }
 
 async function main() {
+  if (!String(opt.model || "").trim()) {
+    console.error("sweep-all requires --model <name>");
+    process.exit(2);
+  }
   fs.mkdirSync(RUNS, { recursive: true });
   const repos0 = discover();
   if (opt.plan) {
@@ -174,7 +177,7 @@ async function main() {
   log("queued " + repos.length + " repos with eligible files: " + repos.map((r) => r.name + "(" + r.eligible + ")").join(", "));
   if (!state.started_at) state.started_at = new Date().toISOString();
   saveState();
-  const passes = [{ name: "pass 1 (breadth: up to " + opt.pass1Limit + " files/repo; ollanet+consilibots in full)", limit: opt.pass1Limit }, { name: "pass 2 (everything left)", limit: 0 }];
+  const passes = [{ name: "pass 1 (breadth: up to " + opt.pass1Limit + " files/repo; priority repos in full)", limit: opt.pass1Limit }, { name: "pass 2 (everything left)", limit: 0 }];
   for (const pass of passes) {
     for (const repo of repos) {
       const outDir = path.join(RUNS, repo.name);

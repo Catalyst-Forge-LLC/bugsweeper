@@ -7,6 +7,6 @@ alwaysApply: true
 
 - After substantive work, commit with a message that says why.
 - Do not push unless the operator asks.
-- Do not publish. `bugsweeper` is `private`. Do not run `npm publish`, `pnpm publish`, or `yarn npm publish`, and do not remove `private`.
+- The package is MIT and publishable. Do not run `npm publish`, `pnpm publish`, or `yarn npm publish` unless the operator asks.
 - The app dev server stays on `127.0.0.1`. The LocalSlip lease name is `bugsweeper`, port 5213.
 - The public page is the FilePress site in `site/`. Its lease is `bugsweeper-site`, port 5214. `pnpm ship` delegates to that site. Do not run ship, and do not create the Pages project, unless the operator asks.

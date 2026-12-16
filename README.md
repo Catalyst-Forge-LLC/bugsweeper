@@ -35,7 +35,7 @@ pnpm bugsweep -- <repoDir> --endpoint http://127.0.0.1:8000/v1 --model <name> --
 pnpm sweep-all -- --workspace <dir> --endpoint http://127.0.0.1:8000/v1 --model <name> --runs runs
 ```
 
-`bugsweep` is stage 1 plus the skeptic for one repo. `sweep-all` walks a workspace twice (a breadth pass, then whatever is left) and refreshes `SUMMARY.md`. Both default to writing next to the engine scripts; pass `--out` / `--runs` so the files land where the UI is looking. `--skip-dir <name>` may be repeated. When it is present, that list replaces the built-in skip set (`test`, `tests`, `__tests__`, `dist`, `build`, `node_modules`, `coverage`, `vendor`, `.git`).
+`bugsweep` is stage 1 plus the skeptic for one repo. `sweep-all` walks a workspace twice (a breadth pass, then whatever is left) and refreshes `SUMMARY.md`. It defaults to the current directory and `http://127.0.0.1:8000/v1`, and it requires `--model`. Both commands default to writing next to the engine scripts; pass `--out` / `--runs` so the files land where the UI is looking. `--skip-dir <name>` may be repeated. When it is present, that list replaces the built-in skip set (`test`, `tests`, `__tests__`, `dist`, `build`, `node_modules`, `coverage`, `vendor`, `.git`).
 
 The UI can start either command. **Stop** signals only that child process. An overnight sweep started outside the UI is left alone; its log is still tailed from `overnight.log`.
 
@@ -80,7 +80,11 @@ pnpm build
 
 ## xFacts labels
 
-- **AppFacts:** [viewer](https://appfacts.dev/v#af1.eNo9kUFrwzAMhf-K8WGnpGHXnMY6BqUlg3VlhzGGk2iuW8c2lpwQSv_7lKTryebpk_WefJG9LB8z6VQHspTPSe8HgABRZpLGMGnWN8qKAWqhQhDKtWK923AZSVFCBlRDpgdWrGnA4dRzqLbV22e1UM1ZlhdpldNJ6an6wQ_vm2gCMRCTIzMPr3wLqxOy9hvZzuAjN8p9D5ZgayaWvLfGaVaDC528ZrKFwBa-LtKx-IQze8LiPOOBtXdQbe6dHUWE3sAgDhvuW_gFv4GHjWh8F7wDR3hHenMHXqAXCLGHOC8hRN8mTu6dqJOxrbx-Z3K5cdrAqTnsT6ccH_HfMUcApPvonH0KHF0jHh7ENApJ8D4Ym6wYO21lflLgsi5OHCF4NOTjyMUjUcCyKLShY6pX3FWsFSk7IuWvPmrId7t1USeNt1-9_gHM86bo) · [raw](APP_FACTS.md)
-- **FeatureFacts:** [FEATURE_FACTS.md](FEATURE_FACTS.md) — the two commands and the review screens. Internal label.
+- **AppFacts:** [viewer](https://appfacts.dev/v#af1.eNo9kUFPwzAMhf9K5AOndhXXnhBDSBODA9tOCKG0NV22NIlip1U17b_jtmOnRM-f8_ycC_RQPmbgdIdQwnNqdwNiwAgZ8BgmzfpaWzVgpXQISrtGrbcbKRNrTiSArtn0KIo1NTqaet43-4Woz1BewGrXJt1Olb08uqujCSxATI7NbPzhG1ydSLTfKKMMPkoj7Hq0jG9mYtl7a1wranChg2sGDQax_7qAE_GJZvZExXnGg2ifqJvcOzuqiL3BQR020rfwC34DDxtV-y54h47pjvTmDrxgrwhjj3FeQIi-SZLaO1UlYxu4fmew3CRtkNQS9qfTTo74P7FEQOK7dS5zKhpdrR4e1GRFrGQfgk2jGDttZX5S0bIuSRwxeDLs4yjFI3Ogsihaw8dUraSrWGvWdiTOX31sMd9u10WVWrr96PUPVgWlog) · [raw](APP_FACTS.md)
+- **FeatureFacts:** [FEATURE_FACTS.md](FEATURE_FACTS.md) — the two commands and the review screens.
+
+## License
+
+[MIT](LICENSE). Copyright 2026 Catalyst Forge LLC.
 
 ToolFacts, AgentFacts, SkillFacts, and ModelFacts do not apply. This is not an MCP server, it does not ship an agent config or a skill, and the model endpoint is one the operator supplies.

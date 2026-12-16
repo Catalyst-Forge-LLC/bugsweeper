@@ -4,7 +4,7 @@ mode: map-backed
 audience: internal
 name: BugSweeper
 type: typescript-node
-status: experimental
+status: active
 selection_state: curated
 features:
   - id: cmd-bugsweep
@@ -102,10 +102,10 @@ basis:
   summary: Curated capabilities within the declared survey and publication scope.
 map: .featurefacts/FEATURES.md
 generated:
-  date: 2026-12-12
+  date: 2026-12-16
   generator: featurefacts
   generator_version: 0.2.7
-  projection_fingerprint: bcab95299fce51b8bafde9e8c0a6c42fc9d263ec3c4d54f67efd3f231b8f8bff
+  projection_fingerprint: f49b53d800d86491597e604196e13e5e4c3feb4c94cee2d4f99e1b8d3aeb006f
 counts:
   scope: eligible-confirmed-active
   registered: 10

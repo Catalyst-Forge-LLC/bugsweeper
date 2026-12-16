@@ -1,9 +1,31 @@
 {
   "name": "bugsweeper",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
   "type": "module",
   "description": "Local-first two-stage AI bug sweeper. CLI engine plus a read-only SvelteKit UI.",
+  "license": "MIT",
+  "author": "Catalyst Forge LLC",
+  "homepage": "https://bugsweeper.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Catalyst-Forge-LLC/bugsweeper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Catalyst-Forge-LLC/bugsweeper/issues"
+  },
+  "keywords": [
+    "bugs",
+    "code-review",
+    "cli",
+    "llm",
+    "static-analysis"
+  ],
+  "files": [
+    "engine",
+    "README.md",
+    "LICENSE"
+  ],
   "bin": {
     "bugsweep": "./engine/bugsweep.mjs",
     "sweep-all": "./engine/sweep-all.mjs"
