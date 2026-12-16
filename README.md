@@ -1,6 +1,6 @@
 # BugSweeper
 
-Local-first two-stage bug sweeper for code you already have on disk. A zero-dependency Node engine scans a git repo, then a skeptic with jailed read-only tools tries to disprove every candidate. This repo packages that engine and a SvelteKit UI that reads an existing `runs/` directory without migrating it and without writing into the repos under review.
+Local-first, strictly read-only two-stage AI bug sweeper and web dashboard for code you already have on disk—built for real, fast-moving, and AI-assisted workspaces using your own local OpenAI-compatible models (such as oMLX or Ollama). Instead of dumping noisy single-pass LLM lint, a zero-dependency Node engine scans one repo or an entire workspace, then a tool-assisted skeptic (jailed read-only to tracked files, with a harsher devil's-advocate second-opinion pass) inspects callers, tests, and surrounding code to demand a concrete trigger and throw out false positives before anything reaches your screen. This repo packages that engine alongside a SvelteKit UI that reads an existing `runs/` directory without migrating it and without ever writing into the repos under review.
 
 ## Quickstart
 
