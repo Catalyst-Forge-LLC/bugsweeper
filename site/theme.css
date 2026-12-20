@@ -39,3 +39,13 @@ main.wrap > .home-with-rail:has(.value-hero) { display: block !important; }
 .home-page .value-proof { scroll-margin-top: 1.5rem; }
 .home-page .value-proof h2 { margin: 1rem 0 .5rem; font: 700 1.1rem/1.4 var(--font-sans, system-ui); letter-spacing: -.015em; text-transform: none; color: var(--ink); }
 .home-page .value-proof .value-result h2 { margin-top: 0; }
+
+/* The header keeps FilePress's 46rem reading measure, which is narrower than the 76rem home page.
+   With the longer tagline, the brand and nav no longer fit on one row there, so the nav dropped
+   underneath. Keep them on one row above phone widths, and let the home header match the home page. */
+header.site-header .wrap { flex-wrap: nowrap; max-width: 52rem; }
+header.site-header .site-nav { flex-shrink: 0; }
+body:has(main .value-hero) header.site-header .wrap { max-width: 76rem; }
+@media (max-width: 30rem) {
+  header.site-header .wrap { flex-wrap: wrap; }
+}
