@@ -6,7 +6,7 @@ export default defineFilepressConfig({
 	title: 'BugSweeper',
 	description:
 		'Local-first two-stage bug sweeper for code already on disk. A Node engine proposes findings, a skeptic tries to disprove them, and a SvelteKit UI reads the run files.',
-	tagline: 'Review bugs in code you already have.',
+	tagline: 'Catch real bugs with a local model that checks its own work.',
 	lede: 'CLI plus a read-only local UI. The model endpoint is yours.',
 	url: 'https://bugsweeper.dev',
 	author: 'Catalyst Forge LLC',
