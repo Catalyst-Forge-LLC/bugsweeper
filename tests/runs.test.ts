@@ -50,7 +50,7 @@ describe("loadRuns", () => {
     expect(ollanet?.eligible).toBe(36);
     expect(ollanet?.scannedOk).toBe(36);
     expect(ollanet?.elapsedMs).toBe(4980000);
-    expect(ollanet?.repoRoot).toBe("Z:/workspace/ollanet");
+    expect(ollanet?.repoRoot).toBe("/path/to/workspace/ollanet");
     expect(loaded.repos.map((item) => item.name)).toContain("queuedrepo");
     expect(loaded.metrics.reposQueued).toBe(1);
     expect(loaded.metrics.confirmed.medium).toBe(14);

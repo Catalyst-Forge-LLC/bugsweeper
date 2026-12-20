@@ -33,7 +33,7 @@ describe("triage sidecar", () => {
 
     fs.writeFileSync(path.join(runs, "ollanet", "summary.json"), JSON.stringify({
       repo: "ollanet",
-      repoRoot: "Z:/nowhere",
+      repoRoot: "/path/to/nowhere",
       eligible: 1,
       scanned_ok: 1,
       pending: 0,

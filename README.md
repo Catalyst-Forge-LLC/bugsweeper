@@ -17,7 +17,7 @@ Point the UI at a real sweep:
 BUGSWEEPER_RUNS_DIR=/absolute/path/to/runs pnpm dev
 ```
 
-A Windows path such as `Z:\workspace\bugsweep\runs` works as-is. The app only reads `SUMMARY.md`, `overnight.log`, `sweep-state.json`, and `runs/<repo>/summary.json` plus `runs/<repo>/files/*.json`. The only file it writes in that directory is `.bugsweeper-triage.json` (triage notes). Scanned repositories are never modified.
+A Windows path such as `C:\path\to\bugsweeper\runs` works as-is. The app only reads `SUMMARY.md`, `overnight.log`, `sweep-state.json`, and `runs/<repo>/summary.json` plus `runs/<repo>/files/*.json`. The only file it writes in that directory is `.bugsweeper-triage.json` (triage notes). Scanned repositories are never modified.
 
 The header has a runs-directory field if you want to switch without restarting. **Default** clears that choice and goes back to the env var, then `./runs`, then the demo fixture. **Pause** stops the 2.5s refresh.
 

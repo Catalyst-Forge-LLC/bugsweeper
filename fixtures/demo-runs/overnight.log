@@ -1,4 +1,4 @@
-[12/12/2026, 4:12:01 AM] sweep-all starting · workspace Z:/workspace · endpoint http://127.0.0.1:8000/v1
+[12/12/2026, 4:12:01 AM] sweep-all starting · workspace /path/to/workspace · endpoint http://127.0.0.1:8000/v1
 [12/12/2026, 4:12:04 AM] queued 3 repos with eligible files: ollanet(36), widgetkit(3), northstar(18)
 [12/12/2026, 4:12:04 AM] === pass 1 (breadth) :: ollanet (attempt 1) ===
 [12/12/2026, 5:35:12 AM] --- ollanet exit 0 in 1h23m

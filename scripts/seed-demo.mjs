@@ -362,7 +362,7 @@ writeRepo("widgetkit", {
 
 writeRepo("northstar", {
   repo: "northstar",
-  repoRoot: "Z:/workspace/northstar",
+  repoRoot: "/path/to/workspace/northstar",
   generated_at: "2026-12-12T04:12:04.000Z",
   model,
   eligible: 18,
@@ -415,7 +415,7 @@ const summaryMd = [
 fs.writeFileSync(path.join(runs, "SUMMARY.md"), summaryMd);
 
 fs.writeFileSync(path.join(runs, "overnight.log"), [
-  "[12/12/2026, 4:12:01 AM] sweep-all starting · workspace Z:/workspace · endpoint http://127.0.0.1:8000/v1",
+  "[12/12/2026, 4:12:01 AM] sweep-all starting · workspace /path/to/workspace · endpoint http://127.0.0.1:8000/v1",
   "[12/12/2026, 4:12:04 AM] queued 3 repos with eligible files: ollanet(36), widgetkit(3), northstar(18)",
   "[12/12/2026, 4:12:04 AM] === pass 1 (breadth) :: ollanet (attempt 1) ===",
   "[12/12/2026, 5:35:12 AM] --- ollanet exit 0 in 1h23m",

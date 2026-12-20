@@ -1,6 +1,6 @@
 {
   "repo": "ollanet",
-  "repoRoot": "Z:/workspace/ollanet",
+  "repoRoot": "/path/to/workspace/ollanet",
   "generated_at": "2026-12-12T05:52:16.397Z",
   "model": "Qwen4-35B-A3B-oQ4e-mtp",
   "eligible": 36,
