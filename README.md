@@ -30,6 +30,16 @@ pnpm start
 
 ## CLI
 
+Install the CLI from npm. Node 20 or newer is required:
+
+```bash
+npm i -g bugsweeper
+bugsweep <repoDir> --endpoint http://127.0.0.1:8000/v1 --model <name> --out runs/<repoName>
+sweep-all --workspace <dir> --endpoint http://127.0.0.1:8000/v1 --model <name> --runs runs
+```
+
+Without installing, use `npx -p bugsweeper bugsweep`. From a checkout of this repo, the same commands run through pnpm:
+
 ```bash
 pnpm bugsweep -- <repoDir> --endpoint http://127.0.0.1:8000/v1 --model <name> --out runs/<repoName>
 pnpm sweep-all -- --workspace <dir> --endpoint http://127.0.0.1:8000/v1 --model <name> --runs runs
@@ -65,7 +75,7 @@ pnpm site:dev
 pnpm site:build
 ```
 
-`pnpm site:dev` claims LocalSlip lease `bugsweeper-site` on port **5214**. `pnpm ship` builds that site and uploads it to Cloudflare Pages project `bugsweeper` on branch `main`. The Pages project and the `bugsweeper.dev` domain still have to exist before the first ship.
+`pnpm site:dev` claims LocalSlip lease `bugsweeper-site` on port **5214**. `pnpm ship` builds that site and uploads it to Cloudflare Pages project `bugsweeper` on branch `main`. The site is live at `https://bugsweeper.dev`.
 
 ## Checks
 

@@ -14,11 +14,14 @@ Stage 2 is the skeptic. It must call `read_file` and `search_repo` before it con
 
 ## Run one repo
 
-From a checkout of this repo, with your endpoint already running:
+Install the CLI from npm, then run it with your endpoint already running:
 
 ```bash
-pnpm bugsweep -- <repoDir> --endpoint http://127.0.0.1:8000/v1 --model <name> --out runs/<repoName>
+npm i -g bugsweeper
+bugsweep <repoDir> --endpoint http://127.0.0.1:8000/v1 --model <name> --out runs/<repoName>
 ```
+
+From a checkout of this repo, the same command is `pnpm bugsweep -- <repoDir> ...`.
 
 `sweep-all` walks a workspace twice and refreshes `SUMMARY.md`. Pass `--out` or `--runs` so the files land where the UI is looking.
 
