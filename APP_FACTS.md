@@ -4,7 +4,7 @@ name: BugSweeper
 type: local web app and CLI
 status: active
 license: MIT
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/Catalyst-Forge-LLC/bugsweeper
 stack:
   language: TypeScript
