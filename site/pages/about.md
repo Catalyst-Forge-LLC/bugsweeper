@@ -16,4 +16,4 @@ The CLI is [MIT](https://github.com/Catalyst-Forge-LLC/bugsweeper/blob/main/LICE
 - Not a bundled model. You supply the OpenAI-compatible endpoint
 - Not a linter, typechecker, or test suite. It looks for bugs that get past mechanical checks
 
-Built by [Catalyst Forge](https://www.catalystforge.com/). [GitHub](https://github.com/Catalyst-Forge-LLC/bugsweeper).
+Built by [Catalyst Forge](https://catalystforge.com/tools/). [GitHub](https://github.com/Catalyst-Forge-LLC/bugsweeper).

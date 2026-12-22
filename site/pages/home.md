@@ -13,10 +13,7 @@ order: 0
 </div>
 <div>
 <div class="stages">
-<div role="group" aria-label="Stage">
-<button type="button" data-set="suspects" aria-pressed="false">Stage 1: suspects</button>
-<button type="button" data-set="skeptic" aria-pressed="true">Stage 2: the skeptic</button>
-</div>
+<div class="switch" role="group" aria-label="Stage"><button type="button" data-set="suspects" aria-pressed="false">Stage 1: suspects</button><button type="button" data-set="skeptic" aria-pressed="true">Stage 2: skeptic</button></div>
 <p aria-live="polite"><span data-when="suspects" hidden>Four suspects. None confirmed yet.</span><span data-when="skeptic">Two hold up and get pinned.</span></p>
 </div>
 <ul class="suspects">
