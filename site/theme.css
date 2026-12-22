@@ -1,51 +1,225 @@
+/* BugSweeper: a mustard field guide, a beetle, and a broom. Only confirmed bugs get pinned. */
 
-/* Outcome-first entry page. Local styles retain this product's palette and type. */
-main.wrap:has(.value-hero) { max-width: 76rem; }
-main.wrap > .home-with-rail:has(.value-hero) { display: block !important; }
-.home-page:has(.value-hero) { width: 100%; max-width: none; }
-.home-page:has(.value-hero) > .page-header { display: none; }
-.home-page:has(.value-hero) > .page-header:has(.draft-banner) { display: block; }
-.home-page:has(.value-hero) > .page-header > :not(.draft-banner) { display: none; }
-.home-page .prose:has(.value-hero) { max-width: none; }
-.home-page .value-hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; padding: clamp(1rem, 3vw, 2.5rem) 0 clamp(2.5rem, 5vw, 4.5rem); border-bottom: 1px solid var(--rule, #ccd3d7); margin-bottom: 2.5rem; }
-.home-page .value-hero > * { min-width: 0; }
-.home-page .value-hero h1 { margin: .8rem 0 1.25rem; max-width: 17ch; font-family: var(--font-serif, Georgia, serif); font-size: clamp(2.25rem, 4.4vw, 3.6rem); line-height: 1.12; letter-spacing: -.035em; color: var(--ink, #202933); text-wrap: balance; }
-.home-page .value-hero .value-kind { margin: 0; font: 600 .875rem/1.5 var(--font-sans, system-ui); color: var(--accent-strong, var(--ink, #202933)); letter-spacing: .025em; }
-.home-page .value-hero .value-lede { max-width: 48ch; margin: 0; font-size: 1.125rem; line-height: 1.65; color: var(--ink-soft, #46515a); }
-.home-page .value-hero .cta-row { margin: 1.6rem 0 1rem; display: flex; flex-wrap: wrap; gap: .75rem 1rem; }
-.home-page .value-hero .cta { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: .75rem 1rem; font-size: 1rem; letter-spacing: 0; text-transform: none; }
-.home-page .value-hero .value-limit { max-width: 55ch; margin: 0; font-size: .875rem; line-height: 1.6; color: var(--ink-soft, #46515a); }
-.home-page .value-proof { text-align: left; margin: 0; padding: clamp(1.25rem, 3vw, 2rem); background: var(--surface, #fff); border: 1px solid var(--rule, #ccd3d7); border-top: 4px solid var(--accent, #376f76); border-radius: var(--radius, 8px); box-shadow: 0 14px 38px color-mix(in srgb, var(--ink, #202933) 8%, transparent); }
-.home-page .value-proof figcaption { margin: 0 0 1rem; font: 600 .875rem/1.5 var(--font-sans, system-ui); color: var(--accent-strong, var(--ink, #202933)); }
-.home-page .value-proof p { margin: .75rem 0; font-size: 1rem; line-height: 1.6; }
-.home-page .value-proof strong { color: var(--ink, #202933); }
-.home-page .value-proof .value-result { padding: 1rem 0; margin: 1rem 0; border-block: 1px solid var(--rule, #ccd3d7); }
-.home-page .value-proof .value-note { margin-bottom: 0; font-size: .875rem; color: var(--ink-soft, #46515a); }
-.home-page .value-proof pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .875rem; line-height: 1.7; margin: 1rem 0; padding: 1rem; }
-.home-page .value-proof img { display: block; max-width: 100%; height: auto; margin: 0; border-radius: 4px; }
-.home-page .prose:has(.value-hero) > :is(p, ul, ol, blockquote) { max-width: 68ch; }
-.home-page .prose:has(.value-hero) > h2 { font-size: 1.5rem; line-height: 1.3; letter-spacing: -.02em; text-transform: none; color: var(--ink, #202933); margin-top: 3rem; }
-.home-with-rail:has(.value-hero) > .xfacts-rail { position: static !important; display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); width: 100% !important; max-width: none; border-top: 1px solid var(--rule, #ccd3d7); padding-top: 2rem; margin-top: 3rem; gap: 1.5rem; }
-.home-with-rail:has(.value-hero) > .xfacts-rail::before { content: 'Product facts'; grid-column: 1 / -1; color: var(--ink, #202933); font: 600 1.25rem/1.4 var(--font-sans, system-ui); }
-.home-with-rail:has(.value-hero) > .xfacts-rail .xfacts-label { width: 100%; max-width: 26rem; }
-.home-page:has(.value-hero) :is(a, button):focus-visible { outline: 3px solid var(--accent-strong, #295d72); outline-offset: 4px; }
-@media (max-width: 760px) { .home-page .value-hero { grid-template-columns: minmax(0, 1fr); gap: 2rem; } .home-page .value-hero h1 { font-size: clamp(2rem, 8vw, 3rem); max-width: 20ch; } .home-page .value-hero .value-lede { font-size: 1.0625rem; } .home-page .value-proof { max-width: none; } }
-@media (prefers-reduced-motion: reduce) { html:has(.value-hero) { scroll-behavior: auto; } }
+@font-face { font-family: 'Abhaya Libre'; src: url('/fonts/abhaya-libre-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Abhaya Libre'; src: url('/fonts/abhaya-libre-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Abhaya Libre'; src: url('/fonts/abhaya-libre-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Abhaya Libre'; src: url('/fonts/abhaya-libre-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Abhaya Libre'; src: url('/fonts/abhaya-libre-800.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
 
-/* Controls supplied by the starter; colors come from the site's theme. */
-.value-hero .cta {border:1px solid var(--rule-strong);border-radius:6px;text-decoration:none}.value-hero .cta-primary{background:var(--ink);color:var(--bg)}.value-hero .cta-secondary{color:var(--ink)}.value-hero .cta:hover{text-decoration:underline}
-
-/* Worked-example headings distinguish the problem, output, and next action. */
-.home-page .value-proof { scroll-margin-top: 1.5rem; }
-.home-page .value-proof h2 { margin: 1rem 0 .5rem; font: 700 1.1rem/1.4 var(--font-sans, system-ui); letter-spacing: -.015em; text-transform: none; color: var(--ink); }
-.home-page .value-proof .value-result h2 { margin-top: 0; }
-
-/* The header keeps FilePress's 46rem reading measure, which is narrower than the 76rem home page.
-   With the longer tagline, the brand and nav no longer fit on one row there, so the nav dropped
-   underneath. Keep them on one row above phone widths, and let the home header match the home page. */
-header.site-header .wrap { flex-wrap: nowrap; max-width: 52rem; }
-header.site-header .site-nav { flex-shrink: 0; }
-body:has(main .value-hero) header.site-header .wrap { max-width: 76rem; }
-@media (max-width: 30rem) {
-  header.site-header .wrap { flex-wrap: wrap; }
+:root {
+	--stage: #e0a436;
+	--stage-ink: #2a1a05;
+	--cta: #2a1a05;
+	--cta-hover: #4b3110;
+	--cta-ink: #ffffff;
+	--cta-radius: 2px;
+	--font-display: 'Abhaya Libre', Georgia, serif;
+	--display-weight: 800;
+	--font-body: 'Abhaya Libre', Georgia, serif;
+	--font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, monospace;
+	--bg: #fffdf7;
+	--ink: #2a1a05;
+	--ink-soft: #63502f;
+	--rule: #ecdfc4;
+	--rule-strong: #d0bb8e;
+	--link: #8f1b0b;
+	--wash: #f8efdb;
+	--code: #2a1a05;
+	--code-ink: #fff3d8;
+	--stage-mark: #c3210f;
+	--gutter: clamp(20px, 4.4vw, 64px);
+	--column: 50rem;
+	--wordmark: 2.2rem;
 }
+
+/* Stage: a full-width opening scene, then quiet reading pages.
+ *
+ * Set the tokens in :root, put class="stage" on the first section of the home page,
+ * and the header, page titles, posts and docs pick up the same material.
+ * FilePress ships this sheet as theme: 'stage'. See docs/BOLD.md in the FilePress repo.
+ */
+html {
+	color-scheme: light;
+	/* Engine tokens follow the stage tokens. */
+	--accent: var(--link); --accent-strong: var(--ink); --accent-wash: var(--wash);
+	--surface: var(--bg); --ink-faint: var(--ink-soft);
+	--font-sans: var(--font-body); --font-serif: var(--font-body);
+}
+html body {
+	background: var(--bg);
+	color: var(--ink);
+	font-family: var(--font-body);
+	font-size: 1.125rem;
+	line-height: 1.6;
+	font-feature-settings: normal;
+}
+main.wrap { max-width: none; padding: 0; }
+:is(a, button, input, summary, [tabindex]):focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+/* Header and footer share the stage's material. */
+.site-header { position: relative; z-index: 2; margin: 0; border: 0; background: var(--stage-bar, var(--stage)); color: var(--stage-ink); }
+.site-header .wrap { max-width: none; padding: 1.1rem var(--gutter); gap: 0.25rem 2rem; }
+.site-title, .site-title:hover { color: inherit; font-family: var(--font-display); font-size: var(--wordmark, 1.75rem); font-weight: 700; letter-spacing: -0.01em; }
+.site-tagline { display: none; }
+.site-nav { flex-wrap: wrap; gap: 0 1.75rem; font-family: var(--font-body); font-size: 1.0625rem; font-weight: 500; letter-spacing: 0; text-transform: none; }
+.site-nav a, .site-nav a.nav-github { padding: 0.65rem 0; color: inherit; letter-spacing: 0; }
+.site-nav a:hover { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.site-footer { margin: 0; padding: 2.25rem 0 2.75rem; border: 0; background: var(--stage-bar, var(--stage)); color: var(--stage-ink); }
+.site-footer .wrap { max-width: none; padding: 0 var(--gutter); font-family: var(--font-body); font-size: 1rem; color: inherit; }
+.site-footer a { padding: 0.35rem 0; color: inherit; }
+.site-footer a:hover { color: inherit; text-decoration: underline; }
+
+/* The opening scene. */
+.home-page { width: 100%; max-width: none; }
+.static-page:has(.stage) > .page-header { display: none; }
+.prose > .stage { width: 100%; max-width: none; margin: 0; padding: 0; background: var(--stage); color: var(--stage-ink); }
+.stage *, .stage *::before, .stage *::after { box-sizing: border-box; }
+.stage :is(h1, h2, h3, p, ul, li, figure) { margin: 0; padding: 0; }
+.stage :is(h1, h2, h3) { line-height: 1.1; }
+.stage ul { list-style: none; }
+.stage img { display: block; border-radius: 0; }
+.stage a.heading-anchor, .stage a.heading-anchor:hover { color: inherit; }
+.stage h1 { font-family: var(--font-display); text-wrap: pretty; }
+.stage button { cursor: pointer; font-family: inherit; }
+.stage .cta {
+	display: inline-flex; align-items: center; justify-content: center; min-height: 58px; padding: 0 1.75rem;
+	border: 0; border-radius: var(--cta-radius, 6px); background: var(--cta); color: var(--cta-ink);
+	font-size: 1.1875rem; font-weight: 700; line-height: 1.2; text-decoration: none;
+}
+.stage .cta:hover { background: var(--cta-hover, var(--cta)); color: var(--cta-ink); }
+.stage .cta:focus-visible { outline-color: var(--stage-ink); }
+
+/* Reading pages. */
+.prose { max-width: none; margin: 0; padding: 0; }
+.prose > * { max-width: var(--column); margin-inline: auto; }
+main.wrap > article > .post-nav, main.wrap > :is(.post-list, .featured, .pager, .topic-group, .newsletter, .empty-state, .error-page) { max-width: 74rem; margin-inline: auto; }
+.prose > :not(:where(.stage)), main.wrap > article > .post-nav, main.wrap > :is(.post-list, .featured, .pager, .topic-group) { width: calc(100% - 2 * var(--gutter)); }
+.prose > .stage + * { margin-top: clamp(3rem, 7vw, 5.5rem); }
+.static-page, main.wrap > article { padding-bottom: clamp(3.5rem, 8vw, 6rem); }
+.static-page:not(.home-page) > .page-header, .post-header {
+	margin: 0 0 clamp(2.25rem, 5vw, 3.75rem); padding: clamp(1.5rem, 4vw, 3rem) max(var(--gutter), calc((100% - 74rem) / 2)) clamp(2.25rem, 5vw, 3.75rem);
+	background: var(--stage); color: var(--stage-ink); border: 0;
+}
+:is(.page-header, .post-header) h1 { margin: 0; color: inherit; font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, 4.75rem); font-weight: var(--display-weight, 700); line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance; }
+:is(.page-header, .post-header) :is(.meta, .hero-lede, a, .byline, time) { color: inherit; }
+.page-header .hero-lede { margin-top: 1rem; font-style: normal; }
+main.wrap > .hero { max-width: none; margin: 0 0 clamp(2.25rem, 5vw, 3.75rem); padding: 0; border: 0; }
+main.wrap > .hero:has(.hero-lede) { padding: 2rem max(var(--gutter), calc((100% - 74rem) / 2)) 2.75rem; background: var(--stage); color: var(--stage-ink); }
+.hero .hero-lede { color: inherit; font-family: var(--font-display); font-style: normal; }
+.prose, .prose :is(p, li) { color: var(--ink); }
+.prose > p:first-of-type { font-size: inherit; line-height: inherit; }
+.prose :is(h2, h3, h4) { font-family: var(--font-display); font-weight: var(--display-weight, 700); color: var(--ink); line-height: 1.12; letter-spacing: -0.015em; text-wrap: balance; }
+.prose > h2 { margin-top: clamp(3rem, 6vw, 4.5rem); font-size: clamp(1.9rem, 3.4vw, 2.75rem); }
+.prose > h3 { font-size: 1.5rem; }
+.prose > :is(h2, h3) + * { margin-top: 1rem; }
+.prose :not(.stage *) > a:not(.cta):not(.heading-anchor), .post-list a, .pager a { color: var(--link); text-decoration-color: currentColor; }
+.prose :not(.stage *) > a:not(.cta):not(.heading-anchor):hover { color: var(--ink); }
+.prose table { border: 0; font-size: 1.0625rem; }
+.prose :is(th, td) { padding: 0.8rem 1.5rem 0.8rem 0; border: 0; border-top: 1px solid var(--rule); vertical-align: top; }
+.prose thead:not(:has(th:not(:empty))) { display: none; }
+.prose th { border: 0; padding-bottom: 0.5rem; font-weight: 700; }
+.prose td:first-child { font-weight: 600; }
+.prose code { padding: 0.12em 0.34em; border-radius: 4px; background: var(--wash); color: inherit; font-family: var(--font-mono); font-size: 0.87em; overflow-wrap: anywhere; }
+.prose pre { padding: 1.2rem 1.35rem; border: 0; border-radius: var(--cta-radius, 6px); background: var(--code); color: var(--code-ink); font-family: var(--font-mono); font-size: 1rem; line-height: 1.6; }
+.prose pre code, .prose pre code * { padding: 0; background: none; color: inherit; font-size: inherit; overflow-wrap: normal; }
+.prose blockquote { padding: 0 0 0 1.25rem; border-left: 4px solid var(--stage); color: var(--ink); font-style: normal; }
+.prose .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.prose > .cta-row .cta { display: inline-flex; align-items: center; min-height: 52px; padding: 0 1.4rem; border-radius: var(--cta-radius, 6px); background: var(--ink); color: var(--bg); font-weight: 700; text-decoration: none; }
+.prose > .cta-row .cta-secondary { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.post-title, .topic-group h2 { font-family: var(--font-display); }
+.post-title a { color: var(--ink); }
+:is(.post-card .excerpt, .meta, .byline) { color: var(--ink-soft); font-size: 1rem; }
+.post-card { border-color: var(--rule); }
+:is(.eyebrow, .read-more, .pager, .post-nav-label, .count, .topic-posts .date) { font-family: var(--font-body); font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.tag-list :is(a, .tag) { padding: 0.2rem 0.8rem; font-family: var(--font-body); font-size: 0.95rem; letter-spacing: 0; text-transform: none; }
+:is(.post-header, .page-header) .tag-list a { border-color: currentColor; }
+
+/* Wide screens: headings hang in a left column and the reading sits beside them. */
+@media (min-width: 68rem) {
+	.prose { display: grid; grid-template-columns: max(var(--gutter), (100% - 74rem) / 2) minmax(0, 22rem) minmax(0, var(--column)) minmax(0, 1fr); align-items: start; }
+	.prose > * { margin-bottom: 0; }
+	.prose > :not(:where(.stage)) { grid-column: 3; width: 100%; max-width: none; margin-inline: 0; }
+	.prose > .stage { grid-column: 1 / -1; }
+	.prose > h2 { grid-column: 2; grid-row: span 3; padding-right: 2.5rem; font-size: clamp(1.7rem, 2.2vw, 2.1rem); }
+	.prose > h2 + * { margin-top: clamp(3.1rem, 6.1vw, 4.7rem); }
+	.prose > .worked-example { grid-column: 2 / 4; }
+	.prose > h2:first-child, .prose > h2:first-child + *, .prose > :first-child { margin-top: 0; }
+}
+
+/* A worked example: what went in, what came out, what to do. */
+.prose > .worked-example { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem 2.25rem; max-width: 74rem; text-align: left; }
+.worked-example > :is(figcaption, .example-context, .value-note, .example-links) { grid-column: 1 / -1; margin: 0; max-width: 48rem; }
+.worked-example > figcaption { font-family: var(--font-display); font-weight: var(--display-weight, 700); font-size: clamp(1.9rem, 3.4vw, 2.75rem); line-height: 1.12; letter-spacing: -0.015em; color: var(--ink); text-wrap: balance; }
+.worked-example :is(.example-context, .value-note, .example-links) { font-size: 1.0625rem; color: var(--ink-soft); }
+.worked-example .example-step { min-width: 0; margin: 1rem 0 0; padding: 1.25rem 0 0; border-top: 5px solid var(--rule-strong); }
+.worked-example .example-report { border-top-color: var(--stage-mark, var(--stage)); }
+.worked-example .example-step h2 { margin: 0 0 1rem; font-size: 1.45rem; }
+.worked-example .example-step h2 span { display: block; margin-bottom: 0.35rem; font-family: var(--font-body); font-size: 1rem; font-weight: 500; letter-spacing: 0; color: var(--ink-soft); }
+.worked-example .example-step :is(p, blockquote, pre, dl) { margin: 0.8rem 0; }
+.worked-example .example-step pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.9375rem; }
+.worked-example .example-payoff { font-weight: 600; }
+
+/* Reading-page colors stop at the edge of the stage. */
+.stage :is(h1, h2, h3, h4, p, li, strong, em) { color: inherit; }
+.stage a:not(.cta):not(.heading-anchor) { color: inherit; text-decoration-color: currentColor; }
+
+/* Small helpers the product pages already use. */
+.prose .mesh-panel { padding: 1.5rem 1.75rem; border-radius: var(--cta-radius, 6px); background: var(--wash); }
+.prose .mesh-panel > :first-child { margin-top: 0; }
+.prose .mesh-panel > :last-child { margin-bottom: 0; }
+.prose .kicker { font-size: 1rem; color: var(--ink-soft); }
+[hidden] { display: none !important; }
+
+/* xFacts labels sit under the page, not beside it. */
+main.wrap > .home-with-rail:has(.stage) { display: block !important; }
+.home-with-rail:has(.stage) > .xfacts-rail { position: static !important; display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.5rem; width: calc(100% - 2 * var(--gutter)) !important; max-width: 74rem; margin: 0 auto clamp(3.5rem, 8vw, 6rem); }
+
+@media (max-width: 34rem) {
+	html body { font-size: 1.0625rem; }
+	.site-nav { gap: 0 1.25rem; }
+	.site-footer .footer-end { align-items: flex-start; }
+	.site-footer :is(.footer-links, .footer-collections) { justify-content: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+/* Wide tables scroll inside their own box on small screens. */
+.prose .comparison-scroll { overflow-x: auto; }
+@media (max-width: 48rem) { .prose > table { display: block; overflow-x: auto; } }
+
+/* ---- This site only ---- */
+html body { font-size: 1.3125rem; line-height: 1.5; }
+.site-title { font-weight: 800; }
+.site-nav, .site-footer .wrap { font-size: 1.25rem; }
+.site-nav { font-weight: 600; }
+.prose > .stage { background: radial-gradient(70% 70% at 70% 25%, #f0bf4a, #d6962a); }
+.stage { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 2.1rem; min-height: 63.75rem; padding: 1.4rem var(--gutter) 2.75rem !important; overflow: hidden; }
+.stage .beetle { position: absolute; right: 0; top: 0; width: min(730px, 50vw); height: auto; filter: drop-shadow(-10px 26px 22px rgba(90, 50, 0, 0.42)); }
+.stage .copy { position: relative; max-width: 43rem; display: flex; flex-direction: column; align-items: flex-start; gap: 1.4rem; }
+.stage h1 { font-size: clamp(3.1rem, 6vw, 5.4rem); font-weight: 800; line-height: 0.88; letter-spacing: -0.03em; }
+.stage .lede { max-width: 27em; font-size: 1.44rem; font-weight: 500; line-height: 1.32; }
+.stage .cta { font-size: 1.44rem; }
+.stage .stages { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; margin-bottom: 1.9rem; }
+.stage .stages > div { display: flex; flex-wrap: wrap; gap: 10px; }
+.stage .stages button { min-height: 54px; padding: 0.35rem 1.4rem; border: 3px solid #2a1a05; border-radius: 2px; background: transparent; color: #2a1a05; font-size: 1.375rem; font-weight: 700; }
+.stage .stages [aria-pressed='true'] { background: #2a1a05; color: #fff; }
+.stage .stages p { font-size: 1.375rem; font-weight: 600; }
+.stage .suspects { position: relative; display: flex; flex-wrap: wrap; gap: 1.6rem 1.125rem; }
+.stage .suspects li { position: relative; flex: 1 1 230px; min-width: 0; padding: 2.1rem 1.25rem 1.25rem; background: #fffef8; box-shadow: 0 12px 18px rgba(80, 45, 0, 0.35); font-size: 1.1875rem; line-height: 1.25; transition: background 0.5s, transform 0.5s; }
+.stage .suspects li::before { content: ''; position: absolute; left: 50%; top: -12px; width: 26px; height: 26px; margin-left: -13px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ff9a86, #c3210f 60%, #7b0f05); box-shadow: 4px 9px 7px rgba(50, 25, 0, 0.45); opacity: 0; transform: translateY(-46px); transition: opacity 0.2s, transform 0.35s cubic-bezier(0.5, 0, 0.3, 1.4); }
+.stage .suspects strong { display: block; font-size: 1.44rem; font-weight: 800; line-height: 1.08; }
+.stage .suspects .where { display: block; margin: 0.35rem 0; font-size: 1.125rem; color: #6b5330; }
+.stage .suspects p { min-height: 4.6rem; }
+.stage .suspects b { font-size: 1.25rem; color: #6b5330; }
+.stage[data-scene='skeptic'] .real::before { opacity: 1; transform: none; }
+.stage[data-scene='skeptic'] .real b { color: #b01c0c; }
+.stage[data-scene='skeptic'] .unsure { background: #f3dca6; transform: translateY(16px) rotate(1.6deg); }
+.stage[data-scene='skeptic'] .wrong { background: #f3dca6; transform: translateY(16px) rotate(-1.4deg); }
+@media (max-width: 86rem) { .stage .beetle { width: 42vw; } .stage .copy { max-width: 50vw; } }
+@media (max-width: 68rem) { .stage { min-height: 0; padding-top: 0 !important; } .stage .beetle { position: static; width: min(600px, 112%); max-width: none; margin: 0 -12% 0 auto; } .stage .copy { max-width: none; } }
+
+/* Wide screens: the header sits on the opening scene, so its material runs to the top edge. */
+@media (min-width: 75rem) {
+	html:has(.stage) .site-header { position: absolute; inset: 0 0 auto; background: none; }
+	.prose > .stage { padding-top: 5.75rem !important; }
+}
+@media (min-width: 75rem) { .site-header .wrap { justify-content: flex-start; } }

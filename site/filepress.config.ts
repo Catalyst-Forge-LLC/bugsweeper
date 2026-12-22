@@ -10,11 +10,10 @@ export default defineFilepressConfig({
 	lede: 'CLI plus a read-only local UI. The model endpoint is yours.',
 	url: 'https://bugsweeper.dev',
 	author: 'Catalyst Forge LLC',
-	logo: '/logo.png',
-	ogImage: '/logo.png',
+	logo: null,
+	ogImage: '/og.png',
 	homePage: 'home',
 	nav: [
-		{ label: 'Home', href: '/' },
 		{ label: 'About', href: '/about' },
 		{ label: 'GitHub', href: github, icon: 'github' }
 	],
